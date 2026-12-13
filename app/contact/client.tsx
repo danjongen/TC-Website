@@ -77,6 +77,16 @@ export function ContactPageClient() {
                 </div>
                 <div data-reveal="line" className="h-px origin-left bg-zinc-900" aria-hidden="true" />
                 <div data-reveal="fade">
+                  <p className="font-mono text-[11px] tracking-[0.2em] text-zinc-400 mb-2">PHONE</p>
+                  <a
+                    href="tel:+13137089185"
+                    className="text-3xl md:text-5xl font-semibold tracking-[-0.03em] text-white transition-colors duration-300 ease-expo hover:text-[#00D26A]"
+                  >
+                    +1 313 708 9185
+                  </a>
+                </div>
+                <div data-reveal="line" className="h-px origin-left bg-zinc-900" aria-hidden="true" />
+                <div data-reveal="fade">
                   <p className="font-mono text-[11px] tracking-[0.2em] text-zinc-400 mb-2">LOCATION</p>
                   <p className="text-3xl md:text-5xl font-semibold tracking-[-0.03em] text-white">Detroit, MI</p>
                 </div>

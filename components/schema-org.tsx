@@ -22,6 +22,7 @@ export function SchemaOrgGraph() {
         description:
           "Technically Creative delivers premium production engineering, technical direction, and production management for global brands and artists, led by Executive Technical Producer Daniel Jongen.",
         email: "info@tc.agency",
+        telephone: "+1-313-708-9185",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Detroit",
@@ -229,6 +230,7 @@ export function ProfessionalServiceSchema() {
       "Touring Production Infrastructure",
     ],
     email: "info@tc.agency",
+    telephone: "+1-313-708-9185",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Detroit",

@@ -77,6 +77,15 @@ export function Footer() {
               </a>
             </div>
             <div>
+              <p className="text-zinc-400 mb-1">Phone</p>
+              <a
+                href="tel:+13137089185"
+                className="text-white transition-colors duration-300 ease-expo hover:text-[#00D26A]"
+              >
+                +1 313 708 9185
+              </a>
+            </div>
+            <div>
               <p className="text-zinc-400 mb-1">Location</p>
               <p className="text-white">Detroit, MI</p>
             </div>

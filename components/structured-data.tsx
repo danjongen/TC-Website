@@ -20,6 +20,7 @@ export function OrganizationSchema() {
     description:
       "TC Agency (tc.agency) is Technically Creative: production engineering, technical direction, and live event automation for high-stakes shows worldwide.",
     email: "info@tc.agency",
+    telephone: "+1-313-708-9185",
     foundingDate: "2020",
     numberOfEmployees: {
       "@type": "QuantitativeValue",
@@ -60,6 +61,7 @@ export function LocalBusinessSchema() {
     image: "https://www.tc.agency/og-image.png",
     url: "https://www.tc.agency",
     email: "info@tc.agency",
+    telephone: "+1-313-708-9185",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Detroit",
