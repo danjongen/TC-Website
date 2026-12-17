@@ -161,7 +161,7 @@ const proof = [
     rows: [
       ["Format", "Residency at Sphere, Las Vegas, and a multi-show run in Germany."],
       ["Role", "Technical direction and site coordination."],
-      ["Scale", "A live show for 45,000 people a night."],
+      ["Scale", "The Germany run: a live show for 45,000 people a night."],
       ["Why it matters", "The same planning, redundancy and show calling runs a public announcement."],
     ],
   },
@@ -373,8 +373,8 @@ export default function CorporateEventsPage() {
               </h2>
               <div className="space-y-4 text-lg leading-relaxed text-zinc-400">
                 <p data-reveal="fade">
-                  Our portfolio includes Backstreet Boys productions at Sphere in Las Vegas and in Germany, a live show
-                  for 45,000 people a night.
+                  Our portfolio includes Backstreet Boys productions at Sphere in Las Vegas, and a live show for 45,000
+                  people a night in Germany.
                 </p>
                 <p data-reveal="fade">
                   That work sets the standard we bring to a keynote or a public announcement: documented systems,

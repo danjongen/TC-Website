@@ -458,7 +458,7 @@ export default function NetworkPage() {
                 <p className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-500">[ CREDITS / TOURING ]</p>
                 <h3 className="mb-4 text-2xl font-semibold tracking-[-0.02em] md:text-3xl">Show-critical networks</h3>
                 <p className="mb-8 max-w-xl text-base leading-relaxed text-zinc-400">
-                  Backstreet Boys at Sphere, Las Vegas, and the Homecoming run in Düsseldorf, a live show for 45,000 people a night.
+                  Backstreet Boys at Sphere, Las Vegas. The Düsseldorf Homecoming is a live show for 45,000 people a night.
                 </p>
                 <span className="font-mono text-xs tracking-[0.2em] text-zinc-400 group-hover:text-[#00D26A]">SEE THE WORK →</span>
               </Link>
