@@ -1,8 +1,7 @@
 const STATS = [
-  ["200+", "PRODUCTIONS"],
-  ["99.97%", "UPTIME"],
-  ["30+", "COUNTRIES"],
-  ["<2HR", "RESPONSE"],
+  ["15+", "YEARS LEADERSHIP"],
+  ["200+", "PRODUCTIONS LED"],
+  ["30+", "COUNTRIES LED"],
 ]
 
 /** First thing on the homepage curtain, right under its gradient edge. */

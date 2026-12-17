@@ -6,9 +6,10 @@ import { Footer } from "@/components/footer"
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Full-spectrum production engineering services: technical direction, automation, system integration, 3D scanning, Unreal Engine, and custom fabrication.",
+    "Full-spectrum production engineering services: corporate events, technical direction, automation, system integration, 3D scanning, Unreal Engine, and custom fabrication.",
   keywords: [
     "production engineering services",
+    "corporate event production",
     "technical direction",
     "event automation",
     "system integration",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services",
     description:
-      "Full-spectrum production engineering. Every technical discipline under one roof, working as a unified system.",
+      "Full-spectrum production engineering, including corporate and public events. Every technical discipline under one roof, working as a unified system.",
     url: "https://www.tc.agency/services",
     siteName: "TC Agency",
     images: [

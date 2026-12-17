@@ -11,7 +11,7 @@ import { CueLabel } from "@/components/motion/cue-label"
  * punctuation attached to a word stays in the same box as that word.
  */
 const TEXT =
-  "Sixty thousand people. One cue. No second take. We engineer the systems that make impossible shows *inevitable*: automation, motion, video, power, and data fused into one machine that *does-not-fail*."
+  "One senior lead from brief to strike. We plan the show, build the systems, and call it live, with the same discipline we bring to *a-live-show-for-45,000-people-a-night*."
 
 /*
  * Scrub window, matching the old framer offsets ["start 0.9", "end 0.6"]:

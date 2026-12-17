@@ -209,9 +209,16 @@ export default function ProductionManagementPage() {
                 same level of attention and accountability. Our production managers function as the central point of
                 coordination between creative, technical, and business stakeholders.
               </p>
-              <p data-reveal="fade" className="text-muted-foreground leading-relaxed">
+              <p data-reveal="fade" className="text-muted-foreground leading-relaxed mb-4">
                 The result is a production that runs on schedule, stays within budget, and delivers the creative
                 intent without compromise. No surprises. No gaps. No excuses.
+              </p>
+              <p data-reveal="fade" className="text-muted-foreground leading-relaxed">
+                For corporate and public events delivered as one plan, see{" "}
+                <Link href="/services/corporate-events" className="text-white underline underline-offset-4 transition-colors duration-300 ease-expo hover:text-[#00D26A]">
+                  Corporate Events
+                </Link>
+                .
               </p>
             </div>
           </section>
@@ -268,7 +275,21 @@ export default function ProductionManagementPage() {
           {/* Related Services */}
           <section className="mb-24">
             <h2 data-reveal="rise" className="text-2xl font-semibold tracking-[-0.03em] mb-12">Related Services</h2>
-            <div className="grid md:grid-cols-2 gap-px bg-zinc-900 border border-zinc-800 max-w-2xl">
+            <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-3">
+              <Link
+                href="/services/corporate-events"
+                className="bg-black p-8 group hover:bg-zinc-900/40 transition-colors duration-300 ease-expo"
+              >
+                <div data-reveal="fade">
+                  <div className="font-mono text-xs text-zinc-500 mb-2">Whole Event</div>
+                  <h3 className="font-semibold mb-2 group-hover:text-[#00D26A] transition-colors duration-300 ease-expo">
+                    Corporate Events
+                  </h3>
+                  <p className="text-sm text-muted-foreground">
+                    Keynotes, launches, announcements and executive events, with one senior lead from brief to strike.
+                  </p>
+                </div>
+              </Link>
               <Link
                 href="/services/executive-consulting"
                 className="bg-black p-8 group hover:bg-zinc-900/40 transition-colors duration-300 ease-expo"

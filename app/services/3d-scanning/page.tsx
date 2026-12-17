@@ -81,7 +81,7 @@ export default function ScanningPage() {
                   <h3 className="text-sm font-mono text-zinc-400 uppercase tracking-widest">Applications</h3>
                   <ul className="space-y-2 text-sm text-muted-foreground">
                     <li>• Festival site topology</li>
-                    <li>• Stadium and arena exteriors</li>
+                    <li>• Large venue and arena exteriors</li>
                     <li>• Construction progress monitoring</li>
                     <li>• Large-scale art installations</li>
                     <li>• Environmental impact assessment</li>

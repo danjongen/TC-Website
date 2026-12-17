@@ -133,7 +133,7 @@ const responsibilities = [
 ]
 
 const useCases = [
-  "Arena and stadium tours",
+  "Large-scale live productions",
   "Residency productions",
   "Corporate keynotes and product launches",
   "Broadcast and live-to-air events",
@@ -175,9 +175,16 @@ export default function TechnicalDirectionPage() {
           <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
             Technical Direction
           </h1>
-          <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
+            <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
             One person accountable for every technical system on your production. From architecture through
             execution, TC provides the leadership that keeps complex shows running with precision.
+          </p>
+          <p data-reveal="fade" className="mt-4 text-base leading-relaxed text-zinc-400">
+            For the whole event, from the brief through broadcast and strike, see{" "}
+            <Link href="/services/corporate-events" className="text-white underline underline-offset-4 transition-colors duration-300 ease-expo hover:text-[#00D26A]">
+              Corporate Events
+            </Link>
+            .
           </p>
         </div>
 
@@ -277,8 +284,14 @@ export default function TechnicalDirectionPage() {
         {/* Related Work */}
         <section className="mb-24">
           <h2 data-reveal="rise" className="text-2xl font-semibold tracking-[-0.03em] mb-12">Related Work</h2>
-          <div className="grid md:grid-cols-3 gap-px bg-zinc-900 border border-zinc-800">
+          <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-2">
             {[
+              {
+                label: "Service",
+                title: "Corporate Events",
+                desc: "End-to-end delivery for keynotes, launches, announcements and executive events. One senior lead from brief to strike.",
+                href: "/services/corporate-events",
+              },
               {
                 label: "Case Study",
                 title: "Sphere Residency",

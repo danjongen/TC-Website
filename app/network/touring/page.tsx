@@ -12,7 +12,7 @@ export const revalidate = 86400
 
 const TITLE = "Touring Network Credits | Show-Critical Networks"
 const DESCRIPTION =
-  "Show-critical production networks for the Backstreet Boys at Sphere, Las Vegas, and the Homecoming stadium shows in Düsseldorf. The engineering behind TC's network installs."
+  "Show-critical production networks for the Backstreet Boys at Sphere, Las Vegas, and the Homecoming run in Düsseldorf, a live show for 45,000 people a night. The engineering behind TC's network installs."
 
 export const metadata: Metadata = {
   title: TITLE,

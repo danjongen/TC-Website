@@ -84,7 +84,7 @@ export default async function PortfolioPreviewPage({
               Engineering at scale.
             </h1>
             <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
-              Stadium tours, immersive installations, and technical innovations for the world's most demanding
+              Large-scale live productions, immersive installations, and technical innovations for the world's most demanding
               productions.
             </p>
           </div>

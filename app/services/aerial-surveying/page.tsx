@@ -201,7 +201,7 @@ export default function AerialSurveyingPage() {
               </p>
               <p data-reveal="fade" className="text-muted-foreground leading-relaxed mb-4">
                 Every flight is conducted under FAA Part 107 certification with full regulatory compliance.
-                We operate across festival grounds, stadium complexes, construction sites, and venue
+                We operate across festival grounds, large venue complexes, construction sites, and venue
                 exteriors, delivering the spatial data that production teams need to plan with confidence.
               </p>
               <p data-reveal="fade" className="text-muted-foreground leading-relaxed">

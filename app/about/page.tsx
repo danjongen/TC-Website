@@ -50,9 +50,9 @@ export default function AboutPage() {
   ]
 
   const credentials = [
-    { label: "Years Experience", value: "15+" },
-    { label: "Global Productions", value: "200+" },
-    { label: "Countries", value: "30+" },
+    { label: "Years Leadership", value: "15+" },
+    { label: "Productions Led", value: "200+" },
+    { label: "Countries Led", value: "30+" },
     { label: "Global Brands", value: "Ford · Google · Visa" },
   ]
 
@@ -199,12 +199,15 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                {/* Credentials */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-14">
+                {/* Credentials: founder and leadership track record, not the 2025 LLC's delivery count. */}
+                <p data-reveal="fade" className="mt-14 font-mono text-[11px] tracking-[0.2em] text-zinc-500">
+                  FOUNDER AND LEADERSHIP EXPERIENCE
+                </p>
+                <div className="mt-6 flex flex-wrap gap-x-10 gap-y-8">
                   {credentials.map((item) => (
-                    <div key={item.label} data-reveal="fade">
+                    <div key={item.label} data-reveal="fade" className="min-w-[8.5rem]">
                       <p className="text-3xl font-semibold tracking-[-0.03em] text-white">{item.value}</p>
-                      <p className="font-mono text-[11px] tracking-[0.2em] text-zinc-400 mt-2">
+                      <p className="mt-2 whitespace-nowrap font-mono text-[11px] tracking-[0.2em] text-zinc-400">
                         {item.label.toUpperCase()}
                       </p>
                     </div>
@@ -256,7 +259,7 @@ export default function AboutPage() {
                   redundancy. Every workflow is documented. Every team member knows their role.
                 </p>
                 <p data-reveal="fade">
-                  Stadium tour, corporate keynote, or immersive brand activation: the rigor is the same. We engineer
+                  A live show for 45,000 people a night, a corporate keynote, or an immersive brand activation: the rigor is the same. We engineer
                   systems that work the first time, every time.
                 </p>
                 <p data-reveal="fade">

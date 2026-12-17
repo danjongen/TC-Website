@@ -141,8 +141,8 @@ export function CloudHero() {
               style={{ animationDelay: "700ms" }}
             >
               <p className="max-w-md text-base leading-relaxed text-zinc-400 md:text-lg">
-                Production engineering for live events where failure is not an option.
-                200+ productions. 30+ countries. 99.97% uptime.
+                Senior-led production engineering for live events. 15+ years leadership. 200+ productions led.
+                30+ countries led.
               </p>
               <div className="flex items-center gap-6">
                 <Link

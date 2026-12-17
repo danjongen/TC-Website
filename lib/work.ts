@@ -34,7 +34,7 @@ export const HOMECOMING_IMAGES = {
     src: "/images/work/bsb-homecoming-full-bowl.jpg",
     width: 1920,
     height: 1080,
-    alt: "The full stadium bowl under the roof trusses, with lasers fanning over the crowd and pyro along the stage front.",
+    alt: "The full house under the roof trusses, with lasers fanning over the crowd and pyro along the stage front.",
     caption: "SHOW / DÜSSELDORF",
   },
   arena: {
@@ -46,7 +46,7 @@ export const HOMECOMING_IMAGES = {
   redLight: {
     src: "/images/work/bsb-homecoming-red-light.jpg",
     ...frame,
-    alt: "Stadium washed in red light, with a tight cross of white beams rising from the stage and the five Backstreet Boys on the LED wall.",
+    alt: "The venue washed in red light, with a tight cross of white beams rising from the stage and the five Backstreet Boys on the LED wall.",
     caption: "SHOW / DÜSSELDORF",
   },
   cardington: {
@@ -96,7 +96,7 @@ export type WorkProject = {
 export const PROJECTS: WorkProject[] = [
   {
     slug: "backstreet-boys-homecoming",
-    title: "Backstreet Boys: Into The Millennium – Homecoming",
+    title: "Backstreet Boys: Into The Millennium, Homecoming",
     client: "Düsseldorf, Germany",
     role: "Technical direction, site coordination and production infrastructure",
     href: "/portfolio#backstreet-boys-homecoming",
