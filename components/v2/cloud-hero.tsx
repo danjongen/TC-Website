@@ -116,9 +116,9 @@ export function CloudHero() {
 
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
-          // pb-48 only on tall phones, so the CTAs clear the cookie banner at 390x844.
-          // Short screens, including landscape under md, keep a small pad so the headline stays inside the stage.
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-4 [@media(max-width:767px)_and_(min-height:700px)]:pb-48 md:px-12 md:pb-24"
+          // Pad from the same svh as the stage. Tall phones get 12rem, enough to clear the cookie banner.
+          // Short stages, including landscape, fall back toward 1rem so the headline stays inside the frame.
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-[clamp(1rem,calc(100svh-28rem),12rem)] md:px-12 md:pb-24"
         >
           <div className="mx-auto w-full max-w-[1600px]">
             <h1
