@@ -97,62 +97,60 @@ const formats = [
 const proof = [
   {
     num: "01",
-    title: "Investor and broadcast event",
+    title: "Investor day for a major automaker, in the room and on the webcast",
     rows: [
-      ["Format", "Capital markets day, in the room and on a broadcast feed."],
-      ["Role", "Production leadership for the main stage."],
-      ["Delivered", "Speaker support, screens, playback, cameras and a called show for the room and the feed."],
+      ["Format", "A two-day capital markets day at the company's headquarters: a filmed product day, then a live webcast presentation day led by the CEO and CFO."],
+      ["Role", "Lead production."],
+      ["Delivered", "Production across both days, built for the analysts, investors, media and employees in the room and for the webcast audience."],
     ],
   },
   {
     num: "02",
-    title: "Livestreamed product reveal",
+    title: "Global livestreamed reveal of an all-electric pickup",
     rows: [
-      ["Format", "Product launch, livestreamed."],
-      ["Role", "Lead technical direction."],
-      ["Delivered", "The reveal moment, cameras, switching, graphics and a stream planned with the stage."],
+      ["Format", "Product reveal carried live to a global livestream audience."],
+      ["Role", "Technical Director."],
+      ["Delivered", "Technical direction for the reveal, with the stage, screens and cameras set so the launch moment worked live on camera."],
     ],
   },
   {
     num: "03",
-    title: "Multi-site announcement",
+    title: "Downtown vehicle reveal on a multi-site live broadcast",
     rows: [
-      ["Format", "One announcement across linked sites, with a live broadcast."],
-      ["Role", "Production leadership."],
-      [
-        "Delivered",
-        "Shared timing, cameras, graphics and backup paths planned before load-in. Press positions and security coordination built into the run of show.",
-      ],
+      ["Format", "An auto show reveal that brought 1,000+ vehicles into downtown Detroit, carried on a multi-site live broadcast."],
+      ["Delivered", "The reveal and its broadcast across sites, coordinated with police and federal security."],
     ],
   },
   {
     num: "04",
-    title: "Facility opening",
+    title: "Two back-to-back plant announcements, concept to live in two weeks",
     rows: [
-      ["Format", "Plant and facility launch, with screens and a feed to other locations."],
-      ["Role", "Production leadership on site."],
+      ["Format", "Public announcements of a major EV and battery investment, one at each of two sites in Tennessee and Kentucky."],
+      ["Role", "Production lead."],
       [
         "Delivered",
-        "Image magnification, streaming and a run of show that could move when official schedules changed. Public attendance handled with protocol, and press positions planned in advance.",
+        "Both production budgets and both load-ins, travelling with the executive team between sites. Both went live on schedule, two weeks from concept, with a deliberately invisible design.",
       ],
     ],
   },
   {
     num: "05",
-    title: "Global launch keynotes",
+    title: "Global smartphone launch keynotes and a CES keynote",
     rows: [
-      ["Format", "Keynote and launch events, repeated across years."],
-      ["Role", "Technical producer and technical director."],
-      ["Delivered", "Main stage, screens, playback and the livestream, rehearsed until the show ran clean."],
+      ["Format", "Flagship global launch events in New York across consecutive years, plus a CES keynote in Las Vegas."],
+      ["Role", "Technical Producer on the launch events. Technical Director and scenic designer on the CES keynote."],
+      [
+        "Delivered",
+        "Launch production built for the room and the livestream, and a CES keynote stage with a wide center screen for client-critical content flanked by live demo areas.",
+      ],
     ],
   },
   {
     num: "06",
-    title: "Broadcast in place of the room",
+    title: "Trade show presence rebuilt as a live broadcast",
     rows: [
-      ["Format", "A planned convention replaced by a live broadcast."],
-      ["Role", "Production leadership for the broadcast."],
-      ["Delivered", "Cameras, graphics and a called show when the live room was no longer the plan."],
+      ["Format", "A cancelled trade show appearance rebuilt as a live broadcast."],
+      ["Delivered", "The broadcast version of the show, produced when the live floor was no longer the plan."],
     ],
   },
   {
@@ -160,19 +158,52 @@ const proof = [
     title: "Backstreet Boys",
     rows: [
       ["Format", "Residency at Sphere, Las Vegas, and a multi-show run in Germany."],
-      ["Role", "Technical direction and site coordination."],
+      ["Role", "Technical Production Manager, crew of about 290."],
       ["Scale", "The Germany run: a live show for 45,000 people a night."],
-      ["Why it matters", "The same planning, redundancy and show calling runs a public announcement."],
+      ["Why it matters here", "The same planning, redundancy and show calling runs a public announcement."],
     ],
   },
   {
     num: "08",
-    title: "Public ceremonies",
+    title: "Fleet keynote in a heritage hall, Michigan Central, Detroit",
+    rows: [
+      ["Format", "A customer keynote in the Grand Hall at Michigan Central, with a wide LED wall, vehicles on the stage floor and theatre seating for an invited audience."],
+      ["Delivered", "Keynote staging inside a restored heritage hall with a glazed roof and overhead lighting truss."],
+    ],
+  },
+  {
+    num: "09",
+    title: "International multi-sport games, sports presentation",
     rows: [
       ["Format", "National and international public ceremonies and sports presentation."],
-      ["Role", "Technical direction for the presentation layer."],
-      ["Delivered", "Timing, playback and a called show in front of a public audience."],
+      [
+        "Role",
+        "Technical Director, Sports Presentation, Glasgow 2014 Commonwealth Games. Technical Director for the Baku 2015 European Games, including a Games-wide AV audit and procurement.",
+      ],
     ],
+  },
+]
+
+const visuals = [
+  {
+    src: "/images/corporate/corporate-keynote-led-wall.jpg",
+    alt: "Keynote speaker on stage beneath a wide LED wall, with the audience seated in front.",
+    caption: "KEYNOTE STAGE AND LED WALL",
+  },
+  {
+    src: "/images/work/mcs-grand-hall-wide.jpg",
+    alt: "Render of a keynote set up in a heritage grand hall, with cameras on risers, screens on stands and rows of seating facing the stage.",
+    caption: "RENDER: GRAND HALL KEYNOTE PLAN",
+  },
+  {
+    src: "/images/corporate/foh-control-arena.jpg",
+    alt: "Front of house control position with audio, lighting and video consoles looking out over a full arena crowd.",
+    caption: "FRONT OF HOUSE CONTROL",
+  },
+  {
+    src: "/images/corporate/show-control-sphere.jpg",
+    alt: "Show control desk with playback and cue screens facing performers on stage inside a domed venue.",
+    caption: "SHOW CONTROL",
   },
 ]
 
@@ -283,8 +314,8 @@ export default function CorporateEventsPage() {
           <div data-reveal="resolve" className="lg:col-span-5">
             <div className="relative aspect-[3/2] overflow-hidden border border-zinc-800">
               <Image
-                src="/images/foh-control.jpg"
-                alt="Front of house control position during a live production."
+                src="/images/corporate/corporate-keynote-grand-hall-crowd.jpg"
+                alt="Corporate keynote in a heritage grand hall, with a full seated audience facing a wide LED wall and vehicles on the stage floor."
                 fill
                 priority
                 className="object-cover"
@@ -372,6 +403,27 @@ export default function CorporateEventsPage() {
                   ))}
                 </dl>
               </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="mb-24">
+          <div className="grid gap-px border border-zinc-800 bg-zinc-900 sm:grid-cols-2">
+            {visuals.map((v) => (
+              <figure key={v.src} className="bg-black">
+                <div data-reveal="resolve" className="relative aspect-[3/2] overflow-hidden">
+                  <Image
+                    src={v.src}
+                    alt={v.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                  />
+                </div>
+                <figcaption className="px-4 py-3 font-mono text-[11px] tracking-[0.2em] text-zinc-500">
+                  {v.caption}
+                </figcaption>
+              </figure>
             ))}
           </div>
         </section>

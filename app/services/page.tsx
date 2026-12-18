@@ -213,7 +213,7 @@ export default function CapabilitiesPage() {
       <section className="pt-40 md:pt-48 pb-[14vh]">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl">
-            <CueLabel index="02" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICES</CueLabel>
+            <CueLabel index="01" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICES</CueLabel>
             <h1 data-vt="title" data-reveal="rise" className="w-fit text-5xl md:text-7xl font-semibold tracking-[-0.03em] text-white mb-8">
               Full-spectrum production engineering
             </h1>
@@ -246,7 +246,7 @@ export default function CapabilitiesPage() {
       {/* Services index */}
       <section className="py-[14vh]">
         <div className="container mx-auto px-6">
-          <CueLabel index="03" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">CAPABILITIES</CueLabel>
+          <CueLabel index="02" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">CAPABILITIES</CueLabel>
 
           <div>
             {services.map((service, i) => (
@@ -303,7 +303,7 @@ export default function CapabilitiesPage() {
       {/* Technology Partners */}
       <section className="py-[14vh]">
         <div className="container mx-auto px-6">
-          <CueLabel index="04" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">TECHNOLOGY PARTNERS</CueLabel>
+          <CueLabel index="03" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">TECHNOLOGY PARTNERS</CueLabel>
           <div className="flex flex-wrap gap-x-10 gap-y-4 max-w-3xl">
             {partners.map((partner) => (
               <span
