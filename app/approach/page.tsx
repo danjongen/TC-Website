@@ -87,7 +87,6 @@ const phases = [
 
 const differentiators = [
   { stat: "100%", label: "Documentation Rate", desc: "Every system fully documented" },
-  { stat: "<2hr", label: "Response Time", desc: "During active productions" },
   { stat: "Zero", label: "Single Points of Failure", desc: "Redundancy built in" },
   { stat: "5+", label: "Years Average Tenure", desc: "Experienced, stable team" },
 ]
@@ -192,7 +191,7 @@ export default function ApproachPage() {
           <CueLabel index="05" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">
             WHAT MAKES US DIFFERENT
           </CueLabel>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-12">
+          <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
             {differentiators.map((item) => (
               <div key={item.label} data-reveal="fade">
                 <p className="text-3xl md:text-5xl font-semibold tracking-[-0.03em] text-white">{item.stat}</p>

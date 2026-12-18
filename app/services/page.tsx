@@ -9,6 +9,20 @@ export const revalidate = 3600 // Revalidate every hour
 const services: { num: string; title: string; desc: string; href: string; details: string[]; specs: Record<string, string> }[] = [
   {
     num: "01",
+    title: "Corporate Events",
+    desc: "End-to-end delivery for keynotes, launches, announcements and executive events.",
+    href: "/services/corporate-events",
+    details: [
+      "One senior lead from brief to strike",
+      "Keynotes, launches and multi-site announcements",
+      "Public-sector and civic events",
+      "Broadcast, remote production and AV as one plan",
+      "Show calling, crew and vendor management",
+    ],
+    specs: { lead: "One accountable lead", scope: "Brief to strike", formats: "Keynote to broadcast" },
+  },
+  {
+    num: "02",
     title: "Executive & Strategic Consulting",
     desc: "High-stakes leadership for productions that demand clarity and certainty.",
     href: "/services/executive-consulting",
@@ -22,10 +36,10 @@ const services: { num: string; title: string; desc: string; href: string; detail
       "Systems, workflow, and automation strategy",
       "Executive representation with clients, partners, and stakeholders",
     ],
-    specs: { experience: "15+ yrs", productions: "200+", markets: "30+ countries" },
+    specs: { yearsLeadership: "15+", productionsLed: "200+", countriesLed: "30+" },
   },
   {
-    num: "02",
+    num: "03",
     title: "Technical Direction",
     desc: "End-to-end technical leadership. One point of control for all production systems.",
     href: "/services/technical-direction",
@@ -36,10 +50,10 @@ const services: { num: string; title: string; desc: string; href: string; detail
       "Vendor management and selection",
       "Technical specification development",
     ],
-    specs: { projects: "200+", uptime: "99.97%", response: "<2hr" },
+    specs: { productionsLed: "200+", scope: "All departments", coverage: "Brief to strike" },
   },
   {
-    num: "03",
+    num: "04",
     title: "Production Management",
     desc: "Complete production oversight. Timeline, budget, and logistics executed with precision.",
     href: "/services/production-management",
@@ -50,10 +64,10 @@ const services: { num: string; title: string; desc: string; href: string; detail
       "Logistics coordination",
       "Stakeholder reporting",
     ],
-    specs: { productions: "200+", venues: "Arenas to Sphere", crews: "500+ managed" },
+    specs: { productionsLed: "200+", venues: "Arenas to Sphere", crews: "500+ managed" },
   },
   {
-    num: "04",
+    num: "05",
     title: "Design & Visualization",
     desc: "From concept to technical blueprint. Accurate visualization before build begins.",
     href: "/services/design-visualization",
@@ -67,7 +81,7 @@ const services: { num: string; title: string; desc: string; href: string; detail
     specs: { deliverables: "CAD / BIM / Previz", formats: "15+", scale: "Venue-accurate" },
   },
   {
-    num: "05",
+    num: "06",
     title: "Unreal Engine Integration",
     desc: "Real-time rendering, virtual production, and LED content workflows.",
     href: "/services/unreal-engine",
@@ -81,7 +95,7 @@ const services: { num: string; title: string; desc: string; href: string; detail
     specs: { resolution: "Up to 16K", engine: "Unreal", scope: "Previz to show" },
   },
   {
-    num: "06",
+    num: "07",
     title: "Workflow Automation",
     desc: "Custom automation that eliminates manual tasks. Faster setup. Fewer errors. Repeatable results.",
     href: "/services/workflow-automation",
@@ -95,7 +109,7 @@ const services: { num: string; title: string; desc: string; href: string; detail
     specs: { pipelines: "Show-critical", cueing: "Automated", documentation: "Versioned" },
   },
   {
-    num: "07",
+    num: "08",
     title: "System Integration",
     desc: "All your tech talking to each other. One system. One interface. Zero gaps.",
     href: "/services/system-integration",
@@ -106,10 +120,10 @@ const services: { num: string; title: string; desc: string; href: string; detail
       "Real-time monitoring dashboards",
       "Failover automation",
     ],
-    specs: { protocols: "20+", scope: "Video / Audio / Light / Motion", uptime: "99.97%" },
+    specs: { protocols: "20+", scope: "Video / Audio / Light / Motion", failover: "Planned" },
   },
   {
-    num: "08",
+    num: "09",
     title: "3D Scanning & Surveying",
     desc: "3D venue scanning and real-time visualization. See your show before you build it.",
     href: "/services/3d-scanning",
@@ -123,7 +137,7 @@ const services: { num: string; title: string; desc: string; href: string; detail
     specs: { deliverables: "Scan / CAD / BIM", coverage: "Venue-scale", output: "Survey-grade" },
   },
   {
-    num: "09",
+    num: "10",
     title: "Aerial Surveying",
     desc: "Aerial data capture for venue and site analysis. Topology, layouts, and conditions documented.",
     href: "/services/aerial-surveying",
@@ -137,7 +151,7 @@ const services: { num: string; title: string; desc: string; href: string; detail
     specs: { coverage: "100 acres/day", resolution: "1cm/px", altitude: "400ft" },
   },
   {
-    num: "10",
+    num: "11",
     title: "Custom Fabrication",
     desc: "Custom-engineered hardware for productions that require solutions that don't exist yet.",
     href: "/services/custom-fabrication",
@@ -199,7 +213,7 @@ export default function CapabilitiesPage() {
       <section className="pt-40 md:pt-48 pb-[14vh]">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl">
-            <CueLabel index="02" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICES</CueLabel>
+            <CueLabel index="01" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICES</CueLabel>
             <h1 data-vt="title" data-reveal="rise" className="w-fit text-5xl md:text-7xl font-semibold tracking-[-0.03em] text-white mb-8">
               Full-spectrum production engineering
             </h1>
@@ -232,7 +246,7 @@ export default function CapabilitiesPage() {
       {/* Services index */}
       <section className="py-[14vh]">
         <div className="container mx-auto px-6">
-          <CueLabel index="03" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">CAPABILITIES</CueLabel>
+          <CueLabel index="02" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">CAPABILITIES</CueLabel>
 
           <div>
             {services.map((service, i) => (
@@ -289,7 +303,7 @@ export default function CapabilitiesPage() {
       {/* Technology Partners */}
       <section className="py-[14vh]">
         <div className="container mx-auto px-6">
-          <CueLabel index="04" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">TECHNOLOGY PARTNERS</CueLabel>
+          <CueLabel index="03" className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">TECHNOLOGY PARTNERS</CueLabel>
           <div className="flex flex-wrap gap-x-10 gap-y-4 max-w-3xl">
             {partners.map((partner) => (
               <span

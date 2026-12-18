@@ -8,30 +8,36 @@ import { CueLabel } from "@/components/motion/cue-label"
 const SERVICES = [
   {
     index: "01",
+    title: "Corporate Events",
+    body: "End-to-end delivery for keynotes, launches, multi-site announcements and public-sector events. One senior lead from brief to strike.",
+    href: "/services/corporate-events",
+  },
+  {
+    index: "02",
     title: "Technical Direction",
     body: "Technical leadership for arena tours, residencies, and broadcast. One accountable lead. Zero surprises on show day.",
     href: "/services/technical-direction",
   },
   {
-    index: "02",
+    index: "03",
     title: "Workflow Automation",
     body: "Show-control pipelines and cueing systems that take human error off the critical path.",
     href: "/services/workflow-automation",
   },
   {
-    index: "03",
+    index: "04",
     title: "Systems Integration",
     body: "Video, lighting, motion, power, and networking engineered as one machine, not a pile of vendors.",
     href: "/services/system-integration",
   },
   {
-    index: "04",
+    index: "05",
     title: "Unreal Engine & Visualization",
     body: "Real-time previs and pixel-accurate content pipelines for screens of any scale, including the biggest one on the planet.",
     href: "/services/unreal-engine",
   },
   {
-    index: "05",
+    index: "06",
     title: "3D & Aerial Surveying",
     body: "LiDAR, photogrammetry, and drone survey. Millimeter truth before a single truck rolls.",
     href: "/services/3d-scanning",

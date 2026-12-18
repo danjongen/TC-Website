@@ -20,6 +20,9 @@ export function Footer() {
           <div data-reveal="fade">
             <h4 className="font-mono text-xs uppercase tracking-wide text-zinc-400 mb-4">Services</h4>
             <div className="space-y-2">
+              <Link href="/services/corporate-events" className={linkClass}>
+                Corporate Events
+              </Link>
               <Link href="/services/consulting" className={linkClass}>
                 Executive Consulting
               </Link>

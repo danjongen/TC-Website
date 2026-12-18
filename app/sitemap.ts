@@ -116,6 +116,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     // Service pages
     {
+      url: `${baseUrl}/services/corporate-events`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/services/executive-consulting`,
       lastModified: new Date(),
       changeFrequency: "monthly",

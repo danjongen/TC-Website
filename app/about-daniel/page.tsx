@@ -72,8 +72,8 @@ export default function AboutDanielPage() {
 
   const notableWork = [
     {
-      title: "Stadium & Arena Tours",
-      desc: "Technical direction for multi-leg global touring productions, managing complex rigging, video, lighting, and audio systems across dozens of venues per run.",
+      title: "Large-Scale Live Productions",
+      desc: "Technical direction for large-scale live productions, managing complex rigging, video, lighting, and audio systems across dozens of venues per run.",
     },
     {
       title: "The Sphere, Las Vegas",
@@ -244,7 +244,7 @@ export default function AboutDanielPage() {
                 Work with Daniel
               </h2>
               <p data-reveal="fade" className="text-lg leading-relaxed text-zinc-400 max-w-xl mb-10">
-                Whether it's a stadium tour, a global product launch, or an immersive installation, let's talk about
+                Whether it is a live show for 45,000 people a night, a global product launch, or an immersive installation, let's talk about
                 how engineering-grade production can elevate your next project.
               </p>
               <Link

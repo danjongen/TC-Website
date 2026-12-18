@@ -144,14 +144,14 @@ export default function PortfolioPage() {
       {/* Backstreet Boys: Into The Millennium, Homecoming */}
       <section id="backstreet-boys-homecoming" aria-labelledby="homecoming-title" className="scroll-mt-28 pb-[14vh]">
         <div className="container mx-auto px-6">
-          <ProjectHeader index="01" id="homecoming-title" title="Backstreet Boys: Into The Millennium – Homecoming">
+          <ProjectHeader index="01" id="homecoming-title" title="Backstreet Boys: Into The Millennium, Homecoming">
             <p data-reveal="fade" className="mt-4 font-mono text-xs tracking-[0.2em] text-zinc-400">
               TECHNICAL DIRECTION, SITE COORDINATION AND PRODUCTION INFRASTRUCTURE | DÜSSELDORF, GERMANY
             </p>
             <div data-reveal="fade" className="mt-6 space-y-4 text-lg leading-relaxed text-zinc-400 max-w-xl">
               <p>
-                For the Backstreet Boys’ Into The Millennium – Homecoming stadium production, Technically Creative
-                supported the work that brought the show from planning and rehearsal into the venue.
+                For the Backstreet Boys Into The Millennium Homecoming, a live show for 45,000 people a night,
+                Technically Creative supported the work that brought the show from planning and rehearsal into the venue.
               </p>
               <p>
                 Daniel’s role spanned technical direction and site coordination, connecting the practical needs of
@@ -166,7 +166,7 @@ export default function PortfolioPage() {
                 show.
               </p>
               <p>
-                The result was a coordinated technical infrastructure supporting a complex stadium production, from
+                The result was a coordinated technical infrastructure supporting a large-scale live production, from
                 early planning through rehearsal and into the Düsseldorf run.
               </p>
             </div>

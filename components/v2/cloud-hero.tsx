@@ -116,12 +116,14 @@ export function CloudHero() {
 
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-16 md:px-12 md:pb-24"
+          // Pad from the same svh as the stage. Tall phones get 12rem, enough to clear the cookie banner.
+          // Short stages, including landscape, fall back toward 1rem so the headline stays inside the frame.
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-[clamp(1rem,calc(100svh-28rem),12rem)] md:px-12 md:pb-24"
         >
           <div className="mx-auto w-full max-w-[1600px]">
             <h1
               data-vt="title"
-              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white md:text-[8.5vw]"
+              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white [@media(max-height:500px)]:max-md:text-[8vw] md:text-[8.5vw]"
             >
               <span className="block overflow-hidden">
                 <span className="tc-load-rise block" style={{ animationDelay: "150ms" }}>
@@ -141,8 +143,8 @@ export function CloudHero() {
               style={{ animationDelay: "700ms" }}
             >
               <p className="max-w-md text-base leading-relaxed text-zinc-400 md:text-lg">
-                Production engineering for live events where failure is not an option.
-                200+ productions. 30+ countries. 99.97% uptime.
+                Senior-led production engineering for live events. 15+ years leadership. 200+ productions led.
+                30+ countries led.
               </p>
               <div className="flex items-center gap-6">
                 <Link

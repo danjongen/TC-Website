@@ -31,7 +31,8 @@ export function CueLabel({
   className?: string
 }) {
   const prefix = index ? `${cue ? "CUE " : ""}${index} / ` : ""
-  const text = `[ ${prefix}${children} ]`
+  // Non-breaking spaces glue the brackets to the label so "]" cannot wrap onto its own line.
+  const text = `[\u00A0${prefix}${children}\u00A0]`
   const [display, setDisplay] = useState(text)
   const ref = useRef<HTMLElement>(null)
 
@@ -53,7 +54,11 @@ export function CueLabel({
           setDisplay(
             text
               .split("")
-              .map((ch, i) => (i < settled || ch === " " || ch === "[" || ch === "]" ? ch : GLYPHS[(i * 7 + frame) % GLYPHS.length]))
+              .map((ch, i) =>
+                i < settled || ch === " " || ch === "\u00A0" || ch === "[" || ch === "]"
+                  ? ch
+                  : GLYPHS[(i * 7 + frame) % GLYPHS.length],
+              )
               .join(""),
           )
           if (settled >= text.length) {
@@ -88,7 +93,9 @@ export function CueLabel({
   return (
     <Tag ref={ref} className={className}>
       <span className="sr-only">{text}</span>
-      <span aria-hidden="true">{display}</span>
+      <span aria-hidden="true" className="max-sm:tracking-[0.12em]">
+        {display}
+      </span>
     </Tag>
   )
 }
