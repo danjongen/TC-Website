@@ -149,8 +149,8 @@ const proof = [
     num: "06",
     title: "Trade show presence rebuilt as a live broadcast",
     rows: [
-      ["Format", "A cancelled trade show appearance rebuilt as a live broadcast."],
-      ["Delivered", "The broadcast version of the show, produced when the live floor was no longer the plan."],
+      ["Format", "A cancelled trade show appearance, rebuilt as a live broadcast."],
+      ["Delivered", "Replanned and produced as a broadcast when the in-person show was cancelled."],
     ],
   },
   {
@@ -193,7 +193,7 @@ const visuals = [
   {
     src: "/images/work/mcs-grand-hall-wide.jpg",
     alt: "Render of a keynote set up in a heritage grand hall, with cameras on risers, screens on stands and rows of seating facing the stage.",
-    caption: "RENDER: GRAND HALL KEYNOTE PLAN",
+    caption: "RENDER: GRAND HALL EVENT PLAN",
   },
   {
     src: "/images/corporate/foh-control-arena.jpg",
@@ -221,7 +221,7 @@ const reasons = [
   "Fewer layers between you and the crew, so decisions are faster and nothing is relayed twice.",
   "Senior leads and a trusted freelance bench, scaled to the event.",
   "Plain answers on scope, schedule and budget.",
-  "Technical direction is built in, not added on.",
+  "Technical direction is part of the plan from the brief.",
 ]
 
 const related = [
@@ -327,7 +327,7 @@ export default function CorporateEventsPage() {
 
         <section className="mb-24 max-w-3xl">
           <CueLabel index="02" cue className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">
-            BEYOND TECHNICAL DIRECTION
+            SCOPE
           </CueLabel>
           <h2 data-reveal="rise" className="mb-6 text-3xl font-semibold tracking-[-0.03em] md:text-4xl">
             One senior lead for the whole production
@@ -383,7 +383,7 @@ export default function CorporateEventsPage() {
             Projects we delivered
           </h2>
           <p data-reveal="fade" className="mb-12 max-w-2xl text-lg leading-relaxed text-zinc-400">
-            Selected projects, described by format, role and scope.
+            Selected corporate, broadcast and public projects.
           </p>
           <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-2">
             {proof.map((card, i) => (
@@ -394,7 +394,7 @@ export default function CorporateEventsPage() {
                 }`}
               >
                 <p data-reveal="fade" className="font-mono text-xs tracking-[0.2em] text-zinc-500">
-                  CARD {card.num}
+                  PROJECT {card.num}
                 </p>
                 <h3 data-reveal="rise" className="mt-4 text-2xl font-semibold tracking-[-0.03em]">
                   {card.title}
