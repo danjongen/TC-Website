@@ -386,8 +386,13 @@ export default function CorporateEventsPage() {
             Selected projects, described by format, role and scope.
           </p>
           <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-2">
-            {proof.map((card) => (
-              <article key={card.num} className="flex flex-col bg-black p-8 md:p-10">
+            {proof.map((card, i) => (
+              <article
+                key={card.num}
+                className={`flex flex-col bg-black p-8 md:p-10 ${
+                  i === proof.length - 1 && proof.length % 2 === 1 ? "md:col-span-2" : ""
+                }`}
+              >
                 <p data-reveal="fade" className="font-mono text-xs tracking-[0.2em] text-zinc-500">
                   CARD {card.num}
                 </p>
