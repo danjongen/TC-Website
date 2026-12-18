@@ -148,7 +148,13 @@ export function Navbar() {
           scrolled ? "border-b border-zinc-900 bg-black/85 backdrop-blur-md" : "border-b border-transparent bg-transparent"
         }`}
       >
-        <div className="mx-auto flex h-16 w-full max-w-[1600px] items-center justify-between px-6 md:px-12">
+        {!scrolled && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-28 bg-gradient-to-b from-black/80 via-black/45 to-transparent"
+          />
+        )}
+        <div className="relative mx-auto flex h-16 w-full max-w-[1600px] items-center justify-between px-6 md:px-12">
           <Link href="/" className="py-1 font-mono text-sm font-bold tracking-tight text-white">
             TECHNICALLY_CREATIVE
           </Link>
@@ -163,7 +169,7 @@ export function Navbar() {
                   href={item.href}
                   aria-current={ariaCurrent(item.href)}
                   className={`group relative py-1 font-mono text-xs tracking-[0.15em] transition-colors duration-300 ease-expo hover:text-white focus-visible:text-white ${
-                    active ? "text-white" : "text-zinc-400"
+                    active ? "text-white" : "text-zinc-200"
                   }`}
                 >
                   {item.name}

@@ -209,14 +209,14 @@ const related = [
   {
     label: "Work",
     title: "Portfolio",
-    body: "Backstreet Boys at Sphere and in Germany, already public. The standard we bring to a keynote.",
+    body: "Backstreet Boys at Sphere and in Germany. The standard we bring to a keynote.",
     href: "/portfolio",
   },
 ]
 
 export default function CorporateEventsPage() {
   return (
-    <main className="min-h-screen bg-black pt-24 pb-16 text-white">
+    <main className="min-h-screen bg-black pt-16 pb-16 text-white md:pt-24">
       <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://www.tc.agency" },
@@ -229,53 +229,69 @@ export default function CorporateEventsPage() {
       <div className="container mx-auto px-6">
         <Link
           href="/services"
-          className="-mt-1 mb-7 inline-flex items-center gap-2 py-1 text-sm text-zinc-400 transition-colors duration-300 ease-expo hover:text-white"
+          className="-mt-1 mb-3 inline-flex items-center gap-2 py-1 text-sm text-zinc-400 transition-colors duration-300 ease-expo hover:text-white md:mb-7"
         >
           <ArrowLeft className="h-4 w-4" />
           Back to Services
         </Link>
 
-        <header className="mb-16 max-w-4xl">
-          <CueLabel index="01" cue className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">
-            CORPORATE EVENTS
-          </CueLabel>
-          <h1
-            data-vt="title"
-            data-reveal="rise"
-            className="mb-6 w-fit max-w-4xl text-4xl font-semibold tracking-[-0.03em] md:text-5xl lg:text-6xl"
-          >
-            Corporate and public events, delivered end to end
-          </h1>
-          <p data-reveal="fade" className="max-w-2xl text-xl leading-relaxed text-zinc-400">
-            Keynotes, launches, announcements and executive events, planned, built and run by the senior people who
-            are in the room on show day.
-          </p>
-          <div data-reveal="fade" className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 bg-[#00D26A] px-6 py-3 font-medium text-black transition-colors duration-300 ease-expo hover:bg-[#00b85c]"
+        <header className="mb-16 grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-7">
+            <CueLabel index="01" cue className="mb-3 font-mono text-[11px] tracking-[0.2em] text-zinc-400 md:mb-6">
+              CORPORATE EVENTS
+            </CueLabel>
+            <h1
+              data-vt="title"
+              data-reveal="rise"
+              className="mb-3 w-fit max-w-4xl text-4xl font-semibold tracking-[-0.03em] md:mb-6 md:text-5xl lg:text-6xl"
             >
-              Start a Project
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="/services/technical-direction"
-              className="inline-flex items-center justify-center px-2 py-3 font-mono text-xs tracking-[0.2em] text-zinc-400 transition-colors duration-300 ease-expo hover:text-white"
-            >
-              SEE TECHNICAL DIRECTION
-            </Link>
+              Corporate and public events, delivered end to end
+            </h1>
+            <p data-reveal="fade" className="max-w-2xl text-lg leading-snug text-zinc-400 md:text-xl md:leading-relaxed">
+              Keynotes, launches, announcements and executive events, planned, built and run by the senior people who
+              are in the room on show day.
+            </p>
+            <div data-reveal="fade" className="mt-5 flex flex-col items-start gap-1 sm:mt-10 sm:flex-row sm:items-center sm:gap-4">
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-2 bg-[#00D26A] px-6 py-3 font-medium text-black transition-colors duration-300 ease-expo hover:bg-[#00b85c]"
+              >
+                Start a Project
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/services/technical-direction"
+                className="inline-flex items-center justify-center px-2 py-3 font-mono text-xs tracking-[0.2em] text-zinc-400 transition-colors duration-300 ease-expo hover:text-white"
+              >
+                SEE TECHNICAL DIRECTION
+              </Link>
+            </div>
+            <p data-reveal="fade" className="mt-4 font-mono text-[11px] tracking-[0.2em] text-zinc-500 lg:mt-12">
+              LEADERSHIP TRACK RECORD
+            </p>
+            <dl className="mt-3 grid grid-cols-3 gap-x-2 md:mt-4 md:flex md:flex-wrap md:gap-x-12 md:gap-y-6">
+              {leadership.map((item) => (
+                <div key={item.label} data-reveal="fade">
+                  <dt className="text-xl font-semibold tracking-[-0.03em] md:text-2xl">{item.value}</dt>
+                  <dd className="mt-1 font-mono text-[10px] leading-tight tracking-[0.06em] text-zinc-400 md:text-[11px] md:tracking-[0.2em]">
+                    {item.label.toUpperCase()}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
-          <p data-reveal="fade" className="mt-12 font-mono text-[11px] tracking-[0.2em] text-zinc-500">
-            LEADERSHIP TRACK RECORD
-          </p>
-          <dl className="mt-4 flex flex-wrap gap-x-12 gap-y-6">
-            {leadership.map((item) => (
-              <div key={item.label} data-reveal="fade">
-                <dt className="text-2xl font-semibold tracking-[-0.03em]">{item.value}</dt>
-                <dd className="mt-1 font-mono text-[11px] tracking-[0.2em] text-zinc-400">{item.label.toUpperCase()}</dd>
-              </div>
-            ))}
-          </dl>
+          <div data-reveal="resolve" className="lg:col-span-5">
+            <div className="relative aspect-[3/2] overflow-hidden border border-zinc-800">
+              <Image
+                src="/images/foh-control.jpg"
+                alt="Front of house control position during a live production."
+                fill
+                priority
+                className="object-cover"
+                sizes="(min-width: 1024px) 40vw, 100vw"
+              />
+            </div>
+          </div>
         </header>
 
         <section className="mb-24 max-w-3xl">
@@ -283,10 +299,9 @@ export default function CorporateEventsPage() {
             BEYOND TECHNICAL DIRECTION
           </CueLabel>
           <h2 data-reveal="rise" className="mb-6 text-3xl font-semibold tracking-[-0.03em] md:text-4xl">
-            More than the technical lead
+            One senior lead for the whole production
           </h2>
           <div className="space-y-4 text-lg leading-relaxed text-zinc-400">
-            <p data-reveal="fade">Technical direction is where most people know us. It is one part of what we deliver.</p>
             <p data-reveal="fade">
               For corporate and public events, TC takes the whole production: the plan, the budget, the vendors, the
               stage, the content pipeline, the broadcast and the crew. One senior lead is accountable for all of it,
@@ -337,8 +352,7 @@ export default function CorporateEventsPage() {
             Projects we delivered
           </h2>
           <p data-reveal="fade" className="mb-12 max-w-2xl text-lg leading-relaxed text-zinc-400">
-            Each card lists the format, the role and what was delivered. Names stay off the page except where the work
-            is already public.
+            Selected projects, described by format, role and scope.
           </p>
           <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-2">
             {proof.map((card) => (

@@ -116,7 +116,7 @@ export function CloudHero() {
 
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-16 md:px-12 md:pb-24"
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-48 md:px-12 md:pb-24"
         >
           <div className="mx-auto w-full max-w-[1600px]">
             <h1
