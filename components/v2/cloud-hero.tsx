@@ -116,12 +116,14 @@ export function CloudHero() {
 
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-48 md:px-12 md:pb-24"
+          // pb-48 only on tall phones, so the CTAs clear the cookie banner at 390x844.
+          // Short screens, including landscape under md, keep a small pad so the headline stays inside the stage.
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-4 [@media(max-width:767px)_and_(min-height:700px)]:pb-48 md:px-12 md:pb-24"
         >
           <div className="mx-auto w-full max-w-[1600px]">
             <h1
               data-vt="title"
-              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white md:text-[8.5vw]"
+              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white [@media(max-height:500px)]:max-md:text-[8vw] md:text-[8.5vw]"
             >
               <span className="block overflow-hidden">
                 <span className="tc-load-rise block" style={{ animationDelay: "150ms" }}>
