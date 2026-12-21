@@ -114,6 +114,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: (path === "/changelog" ? "weekly" : "monthly") as "weekly" | "monthly",
       priority: path === "" ? 0.8 : 0.6,
     })),
+    {
+      url: `${baseUrl}/store/roadcase`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     // Service pages
     {
       url: `${baseUrl}/services/corporate-events`,

@@ -12,7 +12,7 @@ import { storeProducts } from "./products"
 import "./layout-points/layout-points.css"
 
 const description =
-  "Purpose-built hardware and software for live production, including the TC SSL Shelf for SSL Live consoles, Power Symbols for Vectorworks and Layout Points + Datum Label Studio."
+  "Purpose-built hardware and software for live production, including the TC SSL Shelf for SSL Live consoles, Power Symbols for Vectorworks, Layout Points + Datum Label Studio and RoadCase for tour load-out."
 
 export const metadata: Metadata = {
   title: "Store | Live Production Field Tools",
@@ -48,6 +48,7 @@ const catalogJsonLd = {
     ...storeProducts.map((product) => ({ name: product.name, href: product.href })),
     { name: "Power Symbols", href: "/store/power-symbols" },
     { name: "Layout Points + Datum Label Studio", href: "/store/layout-points" },
+    { name: "RoadCase", href: "/store/roadcase" },
   ].map((product, index) => ({
     "@type": "ListItem",
     position: index + 1,
@@ -306,10 +307,83 @@ export default function StorePage() {
           </div>
         </section>
 
+        <section
+          id="roadcase"
+          className="border-t border-zinc-800"
+          aria-labelledby="roadcase-heading"
+        >
+          <div className="mx-auto w-full max-w-[1600px] px-6 py-16 md:px-12 md:py-24">
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+              <CueLabel index="04" className="whitespace-nowrap font-mono text-xs uppercase tracking-[0.25em] text-zinc-400">
+                SOFTWARE TOOL
+              </CueLabel>
+              <p data-reveal="fade" className="whitespace-nowrap font-mono text-xs uppercase tracking-[0.2em] text-amber-300">
+                Beta
+              </p>
+            </div>
+
+            <Link
+              href="/store/roadcase"
+              className="group grid overflow-hidden border border-zinc-800 bg-zinc-900/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D26A] focus-visible:ring-inset md:grid-cols-[1.15fr_0.85fr]"
+            >
+              <div
+                data-reveal="resolve"
+                data-vt="media"
+                data-vt-source="media"
+                className="relative aspect-video overflow-hidden bg-zinc-950 md:aspect-auto md:min-h-[32rem]"
+              >
+                <Image
+                  src="/images/roadcase/thumb-1256646929.jpg"
+                  alt="RoadCase overview film poster: a crew member scans a labelled road case on a truck deck with a phone."
+                  fill
+                  sizes="(min-width: 768px) 58vw, 100vw"
+                  className="object-cover transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                />
+              </div>
+
+              <div className="flex flex-col justify-between p-7 md:p-10 lg:p-12">
+                <div>
+                  <p data-reveal="fade" className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">
+                    Tour load-out software
+                  </p>
+                  <h2
+                    id="roadcase-heading"
+                    data-reveal="rise"
+                    data-vt-source="title"
+                    className="mt-16 text-5xl font-semibold leading-[0.88] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
+                  >
+                    Road
+                    <br />
+                    Case
+                  </h2>
+                  <p data-reveal="fade" className="mt-5 font-mono text-xs uppercase tracking-[0.15em] text-[#00D26A]">
+                    One show. One list. Everyone working from it.
+                  </p>
+                  <p data-reveal="fade" className="mt-7 max-w-xl leading-relaxed text-zinc-300">
+                    Keep the warehouse, the crew and the production office on the same case record, from Excel
+                    import and truck packing through live scanning, labels and freight paperwork.
+                  </p>
+                </div>
+                <span
+                  data-reveal="fade"
+                  className="mt-12 flex items-center justify-between border-t border-zinc-800 pt-6 font-mono text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 ease-expo group-hover:text-[#00D26A]"
+                >
+                  Watch the films
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </Link>
+          </div>
+        </section>
+
         <section className="border-t border-zinc-800">
           <div className="mx-auto grid w-full max-w-[1600px] gap-10 px-6 py-20 md:grid-cols-[1fr_auto] md:items-end md:px-12 md:py-28">
             <div>
-              <CueLabel index="04" className="font-mono text-xs uppercase tracking-[0.25em] text-zinc-400">
+              <CueLabel index="05" className="font-mono text-xs uppercase tracking-[0.25em] text-zinc-400">
                 WHAT SHOULD EXIST?
               </CueLabel>
               <h2 data-reveal="rise" className="mt-5 max-w-[17ch] text-3xl font-semibold tracking-[-0.03em] md:text-5xl">
