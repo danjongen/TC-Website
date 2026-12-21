@@ -341,32 +341,30 @@ export default function StorePage() {
                 />
               </div>
 
-              <div className="grid gap-10 p-7 md:grid-cols-[1.1fr_0.9fr] md:items-end md:p-10 lg:p-12">
-                <div>
-                  <p data-reveal="fade" className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">
-                    Tour load-out software
-                  </p>
-                  <h2
-                    id="roadcase-heading"
-                    data-reveal="rise"
-                    data-vt-source="title"
-                    className="mt-6 text-5xl font-semibold leading-[0.88] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
-                  >
-                    Road
-                    <br />
-                    Case
-                  </h2>
-                  <p data-reveal="fade" className="mt-5 font-mono text-xs uppercase tracking-[0.15em] text-[#00D26A]">
-                    One show. One list. Everyone working from it.
-                  </p>
-                  <p data-reveal="fade" className="mt-7 max-w-xl leading-relaxed text-zinc-300">
-                    Keep the warehouse, the crew and the production office on the same case record, from Excel
-                    import and truck packing through live scanning, labels and freight paperwork.
-                  </p>
-                </div>
+              <div className="p-7 md:p-10 lg:p-12">
+                <p data-reveal="fade" className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">
+                  Tour load-out software
+                </p>
+                <h2
+                  id="roadcase-heading"
+                  data-reveal="rise"
+                  data-vt-source="title"
+                  className="mt-6 text-5xl font-semibold leading-[0.88] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
+                >
+                  Road
+                  <br />
+                  Case
+                </h2>
+                <p data-reveal="fade" className="mt-5 font-mono text-xs uppercase tracking-[0.15em] text-[#00D26A]">
+                  One show. One list. Everyone working from it.
+                </p>
+                <p data-reveal="fade" className="mt-7 max-w-2xl leading-relaxed text-zinc-300">
+                  Keep the warehouse, the crew and the production office on the same case record, from Excel
+                  import and truck packing through live scanning, labels and freight paperwork.
+                </p>
                 <span
                   data-reveal="fade"
-                  className="flex items-center justify-between border-t border-zinc-800 pt-6 font-mono text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 ease-expo group-hover:text-[#00D26A] md:border-t-0 md:pt-0"
+                  className="mt-10 flex items-center justify-between border-t border-zinc-800 pt-6 font-mono text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 ease-expo group-hover:text-[#00D26A]"
                 >
                   Watch the films
                   <span aria-hidden="true">→</span>
