@@ -330,14 +330,14 @@ export default function StorePage() {
                 data-reveal="resolve"
                 data-vt="media"
                 data-vt-source="media"
-                className="relative aspect-video overflow-hidden bg-zinc-950 md:aspect-auto md:min-h-[32rem]"
+                className="relative aspect-video overflow-hidden bg-black md:aspect-auto md:min-h-[28rem]"
               >
                 <Image
                   src="/images/roadcase/thumb-1256646929.jpg"
                   alt="RoadCase overview film poster: a crew member scans a labelled road case on a truck deck with a phone."
                   fill
                   sizes="(min-width: 768px) 58vw, 100vw"
-                  className="object-cover transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  className="object-contain transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 />
                 <div
                   className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"

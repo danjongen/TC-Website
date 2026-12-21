@@ -38,34 +38,33 @@ export function VimeoFilm({ film, priority = false, sizes }: VimeoFilmProps) {
               fill
               priority={priority}
               sizes={sizes}
-              className="object-cover transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+              className="object-cover"
             />
-            <span
-              className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10"
-              aria-hidden="true"
-            />
-            <span className="absolute right-4 top-4 bg-black/80 px-2.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-white md:right-5 md:top-5">
+            <span className="absolute right-3 top-3 bg-black/80 px-2.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-white md:right-4 md:top-4">
               {film.duration}
             </span>
-            <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
-              <span className="flex h-16 w-16 items-center justify-center rounded-full bg-[#00D26A] text-black shadow-[0_0_0_8px_rgba(0,0,0,0.35)] transition-transform duration-300 ease-expo group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 md:h-20 md:w-20">
-                <svg viewBox="0 0 24 24" className="ml-1 h-7 w-7 fill-current md:h-8 md:w-8">
+            <span
+              className="absolute inset-y-0 right-0 flex w-[58%] items-center justify-center"
+              aria-hidden="true"
+            >
+              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[#00D26A] text-black shadow-[0_0_0_8px_rgba(0,0,0,0.35)] transition-transform duration-300 ease-expo group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 md:h-16 md:w-16">
+                <svg viewBox="0 0 24 24" className="ml-0.5 h-6 w-6 fill-current md:h-7 md:w-7">
                   <path d="M8 5.14v13.72L19.12 12 8 5.14z" />
                 </svg>
-              </span>
-            </span>
-            <span className="absolute inset-x-0 bottom-0 p-4 md:p-6">
-              <span className="block max-w-[36ch] text-base font-semibold leading-snug tracking-[-0.02em] text-white md:text-lg">
-                {film.title}
-              </span>
-              <span className="mt-2 block font-mono text-[11px] uppercase tracking-[0.16em] text-zinc-300">
-                Play film
               </span>
             </span>
           </button>
         )}
       </div>
-      <figcaption className="mt-4 text-sm leading-relaxed text-zinc-400">{film.summary}</figcaption>
+      <figcaption className="mt-4">
+        <p className="text-base font-semibold leading-snug tracking-[-0.02em] text-white md:text-lg">
+          {film.title}
+        </p>
+        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.16em] text-zinc-500">
+          {film.duration} · Click to play
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-zinc-400">{film.summary}</p>
+      </figcaption>
     </figure>
   )
 }
