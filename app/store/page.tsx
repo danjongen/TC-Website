@@ -324,28 +324,24 @@ export default function StorePage() {
 
             <Link
               href="/store/roadcase"
-              className="group grid overflow-hidden border border-zinc-800 bg-zinc-900/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D26A] focus-visible:ring-inset md:grid-cols-[1.15fr_0.85fr]"
+              className="group block overflow-hidden border border-zinc-800 bg-zinc-900/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00D26A] focus-visible:ring-inset"
             >
               <div
                 data-reveal="resolve"
                 data-vt="media"
                 data-vt-source="media"
-                className="relative aspect-video overflow-hidden bg-black md:aspect-auto md:min-h-[28rem]"
+                className="relative aspect-video overflow-hidden bg-black"
               >
                 <Image
                   src="/images/roadcase/thumb-1256646929.jpg"
                   alt="RoadCase overview film poster: a crew member scans a labelled road case on a truck deck with a phone."
                   fill
-                  sizes="(min-width: 768px) 58vw, 100vw"
-                  className="object-contain transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                />
-                <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"
-                  aria-hidden="true"
+                  sizes="(min-width: 1600px) 1504px, calc(100vw - 48px)"
+                  className="object-cover transition-transform duration-600 ease-expo group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 />
               </div>
 
-              <div className="flex flex-col justify-between p-7 md:p-10 lg:p-12">
+              <div className="grid gap-10 p-7 md:grid-cols-[1.1fr_0.9fr] md:items-end md:p-10 lg:p-12">
                 <div>
                   <p data-reveal="fade" className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">
                     Tour load-out software
@@ -354,7 +350,7 @@ export default function StorePage() {
                     id="roadcase-heading"
                     data-reveal="rise"
                     data-vt-source="title"
-                    className="mt-16 text-5xl font-semibold leading-[0.88] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
+                    className="mt-6 text-5xl font-semibold leading-[0.88] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
                   >
                     Road
                     <br />
@@ -370,7 +366,7 @@ export default function StorePage() {
                 </div>
                 <span
                   data-reveal="fade"
-                  className="mt-12 flex items-center justify-between border-t border-zinc-800 pt-6 font-mono text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 ease-expo group-hover:text-[#00D26A]"
+                  className="flex items-center justify-between border-t border-zinc-800 pt-6 font-mono text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 ease-expo group-hover:text-[#00D26A] md:border-t-0 md:pt-0"
                 >
                   Watch the films
                   <span aria-hidden="true">→</span>
