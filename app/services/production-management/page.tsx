@@ -213,10 +213,17 @@ export default function ProductionManagementPage() {
                 The result is a production that runs on schedule, stays within budget, and delivers the creative
                 intent without compromise. No surprises. No gaps. No excuses.
               </p>
-              <p data-reveal="fade" className="text-muted-foreground leading-relaxed">
+              <p data-reveal="fade" className="text-muted-foreground leading-relaxed mb-4">
                 For corporate and public events delivered as one plan, see{" "}
                 <Link href="/services/corporate-events" className="text-white underline underline-offset-4 transition-colors duration-300 ease-expo hover:text-[#00D26A]">
                   Corporate Events
+                </Link>
+                .
+              </p>
+              <p data-reveal="fade" className="text-muted-foreground leading-relaxed">
+                For tour load-out, truck packing and live case scanning, see{" "}
+                <Link href="/store/roadcase" className="text-white underline underline-offset-4 transition-colors duration-300 ease-expo hover:text-[#00D26A]">
+                  RoadCase
                 </Link>
                 .
               </p>
