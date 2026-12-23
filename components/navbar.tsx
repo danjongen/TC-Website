@@ -15,6 +15,7 @@ const navItems = [
   { name: "APPROACH", href: "/approach" },
   { name: "PORTFOLIO", href: "/portfolio" },
   { name: "INSIGHTS", href: "/insights" },
+  { name: "ROADCASE", href: "/store/roadcase" },
   { name: "CONTACT", href: "/contact" },
 ]
 
