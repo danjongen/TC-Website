@@ -161,7 +161,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex xl:gap-8">
+          <nav aria-label="Primary" className="hidden items-center gap-4 lg:flex xl:gap-8">
             {navItems.map((item) => {
               const active = item.href === current
               return (
