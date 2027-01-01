@@ -39,6 +39,16 @@ export const metadata: Metadata = {
 }
 
 const articles = [
+  // The flagship case study stays first; the rest are newest first.
+  {
+    slug: "ufo-pod-touring-control-infrastructure",
+    title: "Powering a Flying Stage Element in an RF Nightmare",
+    excerpt:
+      "A 13,000-pound flying stage element, fully wireless, in front of 18,000 people a night. How we built a system that never dropped. Not once.",
+    category: "Case Study",
+    readTime: "10 min read",
+    date: "June 2026",
+  },
   {
     slug: "michigan-central-station-scan-to-event-plan",
     title: "Michigan Central Station: From station scan to event plan.",
@@ -55,15 +65,6 @@ const articles = [
       "Production engineering and technical direction for live events where failure is not an option. How we work, what we deliver, and who we do it for.",
     category: "Perspective",
     readTime: "4 min read",
-    date: "June 2026",
-  },
-  {
-    slug: "ufo-pod-touring-control-infrastructure",
-    title: "Powering a Flying Stage Element in an RF Nightmare",
-    excerpt:
-      "A 13,000-pound flying stage element, fully wireless, in front of 18,000 people a night. How we built a system that never dropped. Not once.",
-    category: "Case Study",
-    readTime: "10 min read",
     date: "June 2026",
   },
 ]

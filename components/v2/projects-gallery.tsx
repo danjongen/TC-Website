@@ -6,7 +6,7 @@ import Link from "next/link"
 import { m, useMotionValue, useMotionValueEvent, useScroll, useTransform } from "framer-motion"
 import { CueLabel } from "@/components/motion/cue-label"
 import { RenderLabel } from "./render-label"
-import { PROJECTS, type WorkProject } from "@/lib/work"
+import { FEATURED_PROJECTS as PROJECTS, type WorkProject } from "@/lib/work"
 
 const GREEN = "#00D26A"
 
@@ -51,7 +51,7 @@ function ProjectCard({ project, index, onCardFocus }: { project: WorkProject; in
       data-cursor="hover"
       data-cursor-label="VIEW"
       onFocus={onCardFocus ? (e) => isKeyboardFocus(e) && onCardFocus(e.currentTarget) : undefined}
-      className="group block w-[85vw] shrink-0 snap-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00D26A] md:w-[56vw]"
+      className="group block w-[75vw] shrink-0 snap-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00D26A] md:w-[56vw]"
     >
       {/* landscape frame at the image's own 16:9, so the approved framing is shown whole.
           Morph source for the page transition: flies into the destination hero. */}
@@ -60,7 +60,7 @@ function ProjectCard({ project, index, onCardFocus }: { project: WorkProject; in
           src={image.src}
           alt={image.alt}
           fill
-          sizes="(max-width: 768px) 85vw, 56vw"
+          sizes="(max-width: 768px) 75vw, 56vw"
           className="object-cover transition-[scale,filter] duration-600 ease-expo group-hover:scale-[1.03] group-hover:brightness-110 group-focus-visible:scale-[1.03] group-focus-visible:brightness-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         />
       </div>
@@ -103,7 +103,7 @@ function PortfolioCard({ onCardFocus }: { onCardFocus?: CardFocusHandler }) {
       href="/portfolio"
       data-cursor="hover"
       onFocus={onCardFocus ? (e) => isKeyboardFocus(e) && onCardFocus(e.currentTarget) : undefined}
-      className="group flex h-[47.8vw] w-[60vw] shrink-0 snap-start items-center justify-center self-start border border-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#00D26A] md:h-[31.5vw] md:w-[30vw]"
+      className="group flex h-[42.2vw] w-[60vw] shrink-0 snap-start items-center justify-center self-start border border-zinc-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#00D26A] md:h-[31.5vw] md:w-[30vw]"
     >
       <span className="font-mono text-base tracking-[0.25em] text-zinc-400 transition-colors duration-300 ease-expo group-hover:text-white group-focus-visible:text-white">
         FULL PORTFOLIO →
@@ -194,7 +194,7 @@ export function ProjectsGallery() {
     <section data-cue="02" data-cue-label="SELECTED WORK" className="relative" aria-label="Featured projects">
       <GalleryHeader />
 
-      <div ref={trackRef} className="relative h-[290vh]">
+      <div ref={trackRef} className="relative h-[230vh]">
         {/* overflow: clip (not hidden) so focusing an off-screen card cannot scroll this frame sideways */}
         <div
           ref={frameRef}

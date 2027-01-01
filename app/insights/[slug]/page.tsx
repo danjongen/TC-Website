@@ -27,6 +27,8 @@ const posts: Record<
     /** Images placed in the body with a "[[figure:key]]" line. */
     figures?: Record<string, WorkImage>
     ogImage?: { url: string; width: number; height: number }
+    /** The project's steps in order, drawn as one connected line under the intro. */
+    steps?: string[]
   }
 > = {
   "michigan-central-station-scan-to-event-plan": {
@@ -55,6 +57,7 @@ const posts: Record<
       grandHallStage: STATION_IMAGES.grandHallStage,
     },
     ogImage: { url: "/og/mcs-grand-hall.jpg", width: 1200, height: 675 },
+    steps: ["3D scan", "Venue model", "Event renders", "CAD plans"],
     category: "Case Study",
     readTime: "3 min read",
     date: "September 29, 2026",
@@ -246,6 +249,29 @@ export default async function InsightPost({ params }: { params: Params }) {
             <p data-reveal="fade" className="text-lg leading-relaxed text-zinc-400 max-w-xl">
               {post.excerpt}
             </p>
+
+            {post.steps && (
+              <ol data-reveal="fade" aria-label="How the project ran" className="mt-10 grid max-w-xl grid-cols-4">
+                {post.steps.map((step, i) => (
+                  <li key={step} className="relative pr-3 pt-6">
+                    {/* one line joins every step, so the four read as a single sequence */}
+                    {i < post.steps!.length - 1 && (
+                      <span aria-hidden="true" className="absolute left-[6px] top-[5px] h-px w-full bg-zinc-700" />
+                    )}
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-0 top-0 h-[11px] w-[11px] rounded-full border border-[#00D26A] bg-black"
+                    />
+                    <span className="block font-mono text-[10px] tracking-[0.2em] text-zinc-500 tabular-nums">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="mt-1 block font-mono text-[11px] leading-snug tracking-[0.15em] text-white">
+                      {step.toUpperCase()}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            )}
 
             <div data-reveal="fade" className="mt-12 flex items-center justify-between gap-6">
               <p className="font-mono text-[11px] tracking-[0.2em] text-zinc-400">

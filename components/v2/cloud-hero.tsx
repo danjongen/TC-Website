@@ -114,6 +114,18 @@ export function CloudHero() {
           aria-hidden="true"
         />
 
+        {/* scrim behind the copy only: the headline and intro sit on a dark floor
+            instead of busy dots, and it fades out with them, leaving the cloud untouched */}
+        <m.div
+          style={{
+            opacity: overlayOpacity,
+            background:
+              "linear-gradient(to top, rgba(0,0,0,0.86) 0%, rgba(0,0,0,0.74) 32%, rgba(0,0,0,0.36) 62%, rgba(0,0,0,0) 100%)",
+          }}
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[70%]"
+          aria-hidden="true"
+        />
+
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
           // Pad from the same svh as the stage. Tall phones get 12rem, enough to clear the cookie banner.
