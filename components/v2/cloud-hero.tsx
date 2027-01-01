@@ -117,13 +117,13 @@ export function CloudHero() {
         <m.div
           style={{ opacity: overlayOpacity, y: reduceMotion ? 0 : titleY }}
           // Pad from the same svh as the stage. Tall phones get 12rem, enough to clear the cookie banner.
-          // Short stages, including landscape, fall back toward 1rem so the headline stays inside the frame.
-          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-[clamp(1rem,calc(100svh-28rem),12rem)] md:px-12 md:pb-24"
+          // Short stages, including landscape and short md screens, fall back toward 1rem so the headline stays inside the frame.
+          className="pointer-events-none absolute inset-0 flex flex-col justify-end px-6 pb-[clamp(1rem,calc(100svh-28rem),12rem)] md:px-12 md:pb-[clamp(1rem,calc(100svh-34rem),6rem)]"
         >
           <div className="mx-auto w-full max-w-[1600px]">
             <h1
               data-vt="title"
-              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white [@media(max-height:500px)]:max-md:text-[8vw] md:text-[8.5vw]"
+              className="select-none text-[11.5vw] font-black leading-[0.86] tracking-[-0.04em] text-white [@media(max-height:500px)]:max-md:text-[8vw] md:text-[8.5vw] [@media(min-width:768px)_and_(max-width:1023px)_and_(max-height:650px)]:text-[7.2vw]"
             >
               <span className="block overflow-hidden">
                 <span className="tc-load-rise block" style={{ animationDelay: "150ms" }}>
@@ -139,12 +139,12 @@ export function CloudHero() {
 
             <div
               inert={covered}
-              className="tc-load-fade-up pointer-events-auto mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between"
+              className="tc-load-fade-up pointer-events-auto mt-10 flex flex-col gap-8 [@media(max-height:650px)]:mt-5 [@media(max-height:650px)]:gap-4 [@media(max-height:430px)]:mt-3 [@media(max-height:430px)]:gap-3 lg:flex-row lg:items-end lg:justify-between"
               style={{ animationDelay: "700ms" }}
             >
-              <div className="max-w-md text-base leading-relaxed md:text-lg">
+              <div className="max-w-md text-base leading-relaxed md:text-lg [@media(max-height:430px)]:text-sm [@media(max-height:430px)]:leading-snug [@media(max-height:430px)]:md:text-sm">
                 <p className="text-white">Event production and technical direction from Detroit, wherever the show is.</p>
-                <p className="mt-3 text-zinc-400">
+                <p className="mt-3 text-zinc-400 [@media(max-height:430px)]:mt-1.5">
                   Senior-led production engineering for live events. 15+ years leadership. 200+ productions led.
                   30+ countries led.
                 </p>
