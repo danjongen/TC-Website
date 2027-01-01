@@ -129,7 +129,7 @@ export function CloudHero() {
                 <span className="tc-load-rise block" style={{ animationDelay: "150ms" }}>
                   WE MAKE IMPOSSIBLE
                 </span>
-              </span>
+              </span>{" "}
               <span className="block overflow-hidden">
                 <span className="tc-load-rise block" style={{ animationDelay: "300ms" }}>
                   SHOWS <span style={{ color: GREEN }}>RUN</span>
@@ -142,10 +142,13 @@ export function CloudHero() {
               className="tc-load-fade-up pointer-events-auto mt-10 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between"
               style={{ animationDelay: "700ms" }}
             >
-              <p className="max-w-md text-base leading-relaxed text-zinc-400 md:text-lg">
-                Senior-led production engineering for live events. 15+ years leadership. 200+ productions led.
-                30+ countries led.
-              </p>
+              <div className="max-w-md text-base leading-relaxed md:text-lg">
+                <p className="text-white">Event production and technical direction from Detroit, wherever the show is.</p>
+                <p className="mt-3 text-zinc-400">
+                  Senior-led production engineering for live events. 15+ years leadership. 200+ productions led.
+                  30+ countries led.
+                </p>
+              </div>
               <div className="flex items-center gap-6">
                 <Link
                   href="/contact"
