@@ -8,11 +8,9 @@ import { Menu, X } from "lucide-react"
 import { DUR, EASE_EXPO, STAGGER } from "@/lib/motion"
 
 const navItems = [
-  { name: "HOME", href: "/" },
   { name: "ABOUT", href: "/about" },
   { name: "SERVICES", href: "/services" },
   { name: "NETWORK", href: "/network" },
-  { name: "APPROACH", href: "/approach" },
   { name: "PORTFOLIO", href: "/portfolio" },
   { name: "INSIGHTS", href: "/insights" },
   { name: "CONTACT", href: "/contact" },

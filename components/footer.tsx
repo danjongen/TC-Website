@@ -45,6 +45,9 @@ export function Footer() {
               <Link href="/about" className={linkClass}>
                 About TC Agency
               </Link>
+              <Link href="/approach" className={linkClass}>
+                Our Approach
+              </Link>
               <Link href="/how-we-work" className={linkClass}>
                 How We Work
               </Link>

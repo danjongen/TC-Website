@@ -91,6 +91,8 @@ export type WorkProject = {
   image: WorkImage
   /** Morph the card into the destination hero. Off when the link lands mid-page. */
   morph?: boolean
+  /** Left off the homepage Selected Work gallery (still listed on the portfolio). */
+  portfolioOnly?: boolean
 }
 
 export const PROJECTS: WorkProject[] = [
@@ -119,7 +121,7 @@ export const PROJECTS: WorkProject[] = [
     slug: "michigan-central-station",
     title: "Michigan Central Station",
     client: "Detroit, Michigan",
-    role: "3D Scan, Venue Model, Renders & CAD Plans",
+    role: "Venue Scan & Previs",
     href: STATION_CASE_STUDY,
     image: STATION_IMAGES.grandHallWide,
     morph: true,
@@ -128,6 +130,8 @@ export const PROJECTS: WorkProject[] = [
     slug: "northline-heritage",
     title: "Northline Heritage Project",
     href: "/portfolio#northline-heritage",
+    // No confirmed role or description yet, so it stays off the homepage.
+    portfolioOnly: true,
     image: {
       src: "/images/work/northline-heritage-hall.jpg",
       ...frame,
@@ -136,3 +140,6 @@ export const PROJECTS: WorkProject[] = [
     },
   },
 ]
+
+/** The homepage Selected Work gallery: real show work first, nothing without a confirmed description. */
+export const FEATURED_PROJECTS = PROJECTS.filter((p) => !p.portfolioOnly)
