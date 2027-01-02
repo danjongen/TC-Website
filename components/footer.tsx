@@ -11,8 +11,8 @@ export function Footer() {
           <div data-reveal="fade" className="md:col-span-2">
             <div className="font-mono text-sm font-bold mb-4 text-white">TECHNICALLY_CREATIVE</div>
             <p className="text-zinc-400 text-sm leading-relaxed max-w-md">
-              Detroit production company for corporate events, live shows and broadcasts. One senior lead, from first
-              brief to strike.
+              Detroit production company for corporate events, live shows and broadcasts. We run the whole
+              production, from first brief to strike.
             </p>
           </div>
 
