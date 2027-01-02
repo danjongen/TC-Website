@@ -11,8 +11,8 @@ export function Footer() {
           <div data-reveal="fade" className="md:col-span-2">
             <div className="font-mono text-sm font-bold mb-4 text-white">TECHNICALLY_CREATIVE</div>
             <p className="text-zinc-400 text-sm leading-relaxed max-w-md">
-              Production engineering and executive technical direction for failure-intolerant environments. We deliver
-              systems that work when it matters most.
+              Detroit production company for corporate events, live shows and broadcasts. We run the whole
+              production, from first brief to strike.
             </p>
           </div>
 
@@ -23,10 +23,13 @@ export function Footer() {
               <Link href="/services/corporate-events" className={linkClass}>
                 Corporate Events
               </Link>
-              <Link href="/services/consulting" className={linkClass}>
+              <Link href="/event-production-detroit" className={linkClass}>
+                Event Production in Detroit
+              </Link>
+              <Link href="/services/executive-consulting" className={linkClass}>
                 Executive Consulting
               </Link>
-              <Link href="/services/automation" className={linkClass}>
+              <Link href="/services/workflow-automation" className={linkClass}>
                 Workflow Automation
               </Link>
               <Link href="/services/unreal-engine" className={linkClass}>

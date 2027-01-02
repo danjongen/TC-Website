@@ -15,25 +15,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Technical Direction | Live Event TD Services | TC Agency",
+  title: { absolute: "Technical Direction for Live Events | Technically Creative" },
   description:
-    "Single point of technical accountability for complex live events, tours, and installations. TC Agency provides end-to-end technical direction with engineering rigor: cross-department coordination, system architecture, risk management, and real-time operations leadership.",
-  keywords: [
-    "technical director for hire",
-    "live event technical director",
-    "hire technical director",
-    "production technical direction",
-    "touring technical director",
-    "technical direction services",
-    "live event TD",
-    "production technical leadership",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Technical direction for corporate events, tours and installations, across lighting, video, audio, rigging and networks, from first plan to show call.",
   openGraph: {
-    title: "Technical Direction | TC Agency",
+    title: "Technical Direction for Live Events | Technically Creative",
     description:
-      "Single point of technical accountability for complex live events, tours, and installations. Engineering rigor applied to every production system.",
+      "Technical direction for corporate events, tours and installations, across lighting, video, audio, rigging and networks, from first plan to show call.",
     url: "https://www.tc.agency/services/technical-direction",
     type: "website",
     images: [
@@ -47,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technical Direction | TC Agency",
+    title: "Technical Direction for Live Events | Technically Creative",
     description:
-      "Single point of technical accountability for complex live events, tours, and installations. Engineering rigor applied to every production system.",
+      "Technical direction for corporate events, tours and installations, across lighting, video, audio, rigging and networks, from first plan to show call.",
     images: ["/og/technical-direction.jpg"],
   },
   alternates: {
@@ -173,7 +161,7 @@ export default function TechnicalDirectionPage() {
         <div className="mb-16 max-w-4xl">
           <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / TECHNICAL DIRECTION</CueLabel>
           <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
-            Technical Direction
+            Technical direction for live events
           </h1>
             <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
             One person accountable for every technical system on your production. From architecture through

@@ -5,18 +5,24 @@ import { ArrowLeft, Layers, Box, Eye, Zap } from "lucide-react"
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Unreal Engine Integration | Real-Time Visualization | TC Agency",
+  title: { absolute: "Unreal Engine for Live Events | Technically Creative" },
   description:
-    "TC Agency delivers production-grade Unreal Engine integration for live events, virtual production, and immersive experiences. Real-time visualization, LED volume workflows, and nDisplay configuration.",
-  keywords: [
-    "Unreal Engine",
-    "virtual production",
-    "real-time visualization",
-    "LED volume",
-    "nDisplay",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Unreal Engine for live events: venue previsualization, LED volume and nDisplay setup, and real-time content for the stage.",
+  openGraph: {
+    title: "Unreal Engine for Live Events | Technically Creative",
+    description:
+      "Unreal Engine for live events: venue previsualization, LED volume and nDisplay setup, and real-time content for the stage.",
+    url: "https://www.tc.agency/services/unreal-engine",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Unreal Engine for Live Events | Technically Creative" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Unreal Engine for Live Events | Technically Creative",
+    description:
+      "Unreal Engine for live events: venue previsualization, LED volume and nDisplay setup, and real-time content for the stage.",
+    images: ["/og-image.png"],
+  },
   alternates: {
     canonical: "https://www.tc.agency/services/unreal-engine",
   },
@@ -39,7 +45,7 @@ export default function UnrealEnginePage() {
         <div className="mb-16 max-w-4xl">
           <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / UNREAL ENGINE</CueLabel>
           <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
-            Unreal Engine Integration
+            Unreal Engine for live events
           </h1>
           <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
             Production-grade real-time visualization and virtual production workflows. See your show before a single

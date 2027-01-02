@@ -19,27 +19,11 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Automation & AI Operations | Business Process Automation | TC Agency",
+  title: { absolute: "Business Automation and AI Operations | Technically Creative" },
   description:
     "TC Agency builds automated workflows, operations systems, and AI-powered business tools. Order notifications, inventory management, supplier tracking, and intelligent operations for e-commerce and service businesses.",
-  keywords: [
-    "business automation",
-    "AI operations",
-    "workflow automation",
-    "order automation",
-    "e-commerce automation",
-    "Shopify automation",
-    "WooCommerce automation",
-    "operations automation",
-    "business process automation",
-    "AI business tools",
-    "automated reporting",
-    "inventory automation",
-    "TC Agency",
-    "Technically Creative",
-  ],
   openGraph: {
-    title: "Automation & AI Operations | TC Agency",
+    title: "Business Automation and AI Operations | Technically Creative",
     description:
       "Automated workflows, operations systems, and AI-powered business tools. The same systems we built to run our own business, now available for yours.",
     url: "https://www.tc.agency/services/automation-ops",
@@ -55,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Automation & AI Operations | TC Agency",
+    title: "Business Automation and AI Operations | Technically Creative",
     description:
       "Automated workflows, operations systems, and AI-powered tools for businesses that want to stop doing things manually.",
     images: ["/og-image.png"],

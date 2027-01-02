@@ -35,6 +35,8 @@ export function CueLabel({
   const text = `[\u00A0${prefix}${children}\u00A0]`
   const [display, setDisplay] = useState(text)
   const ref = useRef<HTMLElement>(null)
+  // Only while it decodes does the page carry the label twice; at rest it is there once.
+  const scrambling = display !== text
 
   useEffect(() => {
     const el = ref.current
@@ -92,8 +94,8 @@ export function CueLabel({
 
   return (
     <Tag ref={ref} className={className}>
-      <span className="sr-only">{text}</span>
-      <span aria-hidden="true" className="max-sm:tracking-[0.12em]">
+      {scrambling && <span className="sr-only">{text}</span>}
+      <span aria-hidden={scrambling || undefined} className="max-sm:tracking-[0.12em]">
         {display}
       </span>
     </Tag>

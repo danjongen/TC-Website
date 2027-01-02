@@ -10,12 +10,12 @@ import { RenderLabel } from "@/components/v2/render-label"
 export const dynamic = "force-static"
 export const revalidate = 86400
 
-const TITLE = "Network Installation | UniFi Design, Install and Management"
+const TITLE = "UniFi Network Installer, Metro Detroit | Technically Creative"
 const DESCRIPTION =
-  "UniFi network design, installation and management for offices, schools, studios and venues in Metro Detroit. Show-grade engineering, a full handover pack and one accountable engineer."
+  "UniFi design, installation and management for offices, schools, studios and venues across Metro Detroit, with a full handover pack."
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   keywords: [
     "UniFi installer Detroit",

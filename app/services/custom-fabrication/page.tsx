@@ -16,23 +16,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Custom Fabrication | Production Hardware Engineering | TC Agency",
+  title: { absolute: "Custom Fabrication for Live Events | Technically Creative" },
   description:
-    "TC Agency engineers and fabricates custom production hardware for live events, touring, and installations. CNC machining, 3D printing, cable assembly, structural engineering, and rapid prototyping.",
-  keywords: [
-    "custom fabrication live events",
-    "production hardware engineering",
-    "CNC machining entertainment",
-    "custom rigging hardware",
-    "3D printing production",
-    "cable harness assembly",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Custom show hardware for events, tours and installations: 3D printed and CNC parts, cable assemblies, mounts and quick prototypes.",
   openGraph: {
-    title: "Custom Fabrication | Production Hardware Engineering | TC Agency",
+    title: "Custom Fabrication for Live Events | Technically Creative",
     description:
-      "Custom-engineered hardware for productions that require solutions that don't exist yet. From concept through delivery.",
+      "Custom show hardware for events, tours and installations: 3D printed and CNC parts, cable assemblies, mounts and quick prototypes.",
     url: "https://www.tc.agency/services/custom-fabrication",
     type: "website",
     images: [
@@ -46,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Fabrication | Production Hardware Engineering | TC Agency",
+    title: "Custom Fabrication for Live Events | Technically Creative",
     description:
-      "Custom-engineered hardware for productions that require solutions that don't exist yet. From concept through delivery.",
+      "Custom show hardware for events, tours and installations: 3D printed and CNC parts, cable assemblies, mounts and quick prototypes.",
     images: ["/og-image.png"],
   },
   alternates: {
@@ -155,7 +145,7 @@ export default function CustomFabricationPage() {
         <div className="mb-16 max-w-4xl">
           <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / CUSTOM FABRICATION</CueLabel>
           <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
-            Production Hardware Engineering
+            Custom fabrication for live events
           </h1>
           <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
             Custom-engineered hardware for productions that require solutions that don't exist yet. From mechanical

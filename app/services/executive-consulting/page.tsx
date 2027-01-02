@@ -20,26 +20,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Executive & Strategic Consulting | Production Engineering | TC Agency",
+  title: { absolute: "Event Production Consulting | Technically Creative" },
   description:
-    "Senior production leadership and strategic consulting for high-stakes environments. TC Agency delivers decision frameworks, risk mitigation, vendor strategy, budget intelligence, and cross-department alignment for complex global productions.",
-  keywords: [
-    "executive consulting",
-    "strategic consulting",
-    "production leadership",
-    "technical direction",
-    "risk mitigation",
-    "vendor strategy",
-    "decision frameworks",
-    "budget intelligence",
-    "production management",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Senior advice before you commit: feasibility, budget, vendor strategy and risk for live events, tours and installations.",
   openGraph: {
-    title: "Executive & Strategic Consulting | TC Agency",
+    title: "Event Production Consulting | Technically Creative",
     description:
-      "High-level production and technical strategy for shows and programs that demand clarity, reliability, and senior leadership. Decision frameworks, risk control, and operational alignment.",
+      "Senior advice before you commit: feasibility, budget, vendor strategy and risk for live events, tours and installations.",
     url: "https://www.tc.agency/services/executive-consulting",
     type: "website",
     images: [
@@ -53,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Executive & Strategic Consulting | TC Agency",
+    title: "Event Production Consulting | Technically Creative",
     description:
-      "High-level production and technical strategy for shows and programs that demand clarity, reliability, and senior leadership.",
+      "Senior advice before you commit: feasibility, budget, vendor strategy and risk for live events, tours and installations.",
     images: ["/og/consulting.jpg"],
   },
   alternates: {

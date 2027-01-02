@@ -5,6 +5,7 @@ import { Suspense } from "react"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { ContactForm } from "@/components/contact-form"
+import { BuyerFacts } from "@/components/buyer-facts"
 import { BreadcrumbSchema } from "@/components/structured-data"
 import { CueLabel } from "@/components/motion/cue-label"
 
@@ -32,11 +33,10 @@ export function ContactPageClient() {
               data-reveal="rise"
               className="w-fit text-5xl md:text-7xl font-semibold tracking-[-0.03em] text-white mb-8"
             >
-              Let's talk
+              Tell us about your event
             </h1>
             <p data-reveal="fade" className="text-lg leading-relaxed text-zinc-400">
-              Ready to discuss your next project? We bring precision engineering and technical expertise to make your
-              vision happen.
+              Tell us the date, the venue and what has to happen, and we&apos;ll take it from there.
             </p>
           </div>
         </div>
@@ -92,11 +92,11 @@ export function ContactPageClient() {
                 </div>
               </div>
 
-              <div data-reveal="fade" className="mt-16 max-w-xl">
-                <h3 className="text-xl font-semibold text-white mb-3">We're ready to talk</h3>
-                <p className="text-lg leading-relaxed text-zinc-400">
-                  Large-scale production, technical consulting, or automation: we're here to make it happen.
-                </p>
+              <div className="mt-16 max-w-xl">
+                <h2 data-reveal="fade" className="mb-6 text-xl font-semibold text-white">
+                  Before you write
+                </h2>
+                <BuyerFacts />
               </div>
             </div>
           </div>

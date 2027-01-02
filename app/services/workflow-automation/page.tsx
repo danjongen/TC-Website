@@ -16,27 +16,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Workflow Automation | Production Systems Engineering | TC Agency",
+  title: { absolute: "Show Control and Workflow Automation | Technically Creative" },
   description:
-    "TC Agency engineers custom workflow automation that eliminates manual tasks, reduces errors, and creates repeatable production systems. Show control, data pipelines, version control, and timecode automation for live events.",
-  keywords: [
-    "workflow automation live events",
-    "production automation systems",
-    "show control programming",
-    "automation systems live events",
-    "workflow automation",
-    "production automation",
-    "control systems",
-    "cue automation",
-    "timecode automation",
-    "data pipeline automation",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Show control, cueing, timecode and data workflows for live events, built to cut manual steps and repeat the same way every time.",
   openGraph: {
-    title: "Workflow Automation | Production Systems Engineering | TC Agency",
+    title: "Show Control and Workflow Automation | Technically Creative",
     description:
-      "Custom automation systems that eliminate manual tasks, reduce errors, and create repeatable production workflows for live events and broadcast.",
+      "Show control, cueing, timecode and data workflows for live events, built to cut manual steps and repeat the same way every time.",
     url: "https://www.tc.agency/services/workflow-automation",
     type: "website",
     images: [
@@ -50,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Workflow Automation | Production Systems Engineering | TC Agency",
+    title: "Show Control and Workflow Automation | Technically Creative",
     description:
-      "Custom automation systems that eliminate manual tasks, reduce errors, and create repeatable production workflows for live events and broadcast.",
+      "Show control, cueing, timecode and data workflows for live events, built to cut manual steps and repeat the same way every time.",
     images: ["/og-image.png"],
   },
   alternates: {

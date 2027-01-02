@@ -6,18 +6,24 @@ import { ArrowLeft, Scan, Map, Ruler, Plane, Target } from "lucide-react"
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "3D Scanning & Aerial Surveying | Venue Documentation | TC Agency",
+  title: { absolute: "3D Venue Scanning and Point Clouds | Technically Creative" },
   description:
-    "TC Agency provides high-precision 3D scanning and aerial surveying for venue documentation, site analysis, and production planning. LiDAR, photogrammetry, and drone-based capture.",
-  keywords: [
-    "3D scanning",
-    "LiDAR",
-    "photogrammetry",
-    "aerial surveying",
-    "venue scanning",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "LiDAR scans of venues and event spaces, delivered as point clouds, 3D models and CAD drawings your production team can plan from.",
+  openGraph: {
+    title: "3D Venue Scanning and Point Clouds | Technically Creative",
+    description:
+      "LiDAR scans of venues and event spaces, delivered as point clouds, 3D models and CAD drawings your production team can plan from.",
+    url: "https://www.tc.agency/services/3d-scanning",
+    type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "3D Venue Scanning and Point Clouds | Technically Creative" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "3D Venue Scanning and Point Clouds | Technically Creative",
+    description:
+      "LiDAR scans of venues and event spaces, delivered as point clouds, 3D models and CAD drawings your production team can plan from.",
+    images: ["/og-image.png"],
+  },
   alternates: {
     canonical: "https://www.tc.agency/services/3d-scanning",
   },
@@ -39,7 +45,7 @@ export default function ScanningPage() {
         {/* Header */}
         <div className="mb-16 max-w-4xl">
           <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / 3D SCANNING & AERIAL SURVEYING</CueLabel>
-          <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">Reality Capture</h1>
+          <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">3D venue scanning</h1>
           <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
             High-precision 3D scanning and aerial surveying that captures every dimension of your venue. The foundation
             for accurate planning and visualization.

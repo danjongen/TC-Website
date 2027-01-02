@@ -5,13 +5,13 @@ import { Footer } from "@/components/footer"
 import { CueLabel } from "@/components/motion/cue-label"
 
 export const metadata: Metadata = {
-  title: "Daniel Jongen | Executive Technical Producer | TC Agency",
+  title: "Daniel Jongen, Executive Technical Producer",
   description:
-    "Daniel Jongen is an Executive Technical Producer with 15+ years in live production and technical direction. Specializing in large-format touring, corporate events, broadcast infrastructure, and immersive installations across 30+ countries.",
+    "Daniel Jongen is the founder and Executive Technical Producer of Technically Creative, with 15+ years in live production, touring and broadcast.",
   openGraph: {
-    title: "Daniel Jongen | Executive Technical Producer | TC Agency",
+    title: "Daniel Jongen, Executive Technical Producer",
     description:
-      "15+ years in live production and technical direction. 200+ productions across 30+ countries for Fortune 500 brands and global touring artists.",
+      "Daniel Jongen is the founder and Executive Technical Producer of Technically Creative, with 15+ years in live production, touring and broadcast.",
     url: "https://www.tc.agency/about-daniel",
     siteName: "TC Agency",
     images: [
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Daniel Jongen | Executive Technical Producer | TC Agency",
+    title: "Daniel Jongen, Executive Technical Producer",
     description:
-      "15+ years in live production and technical direction. 200+ productions across 30+ countries.",
+      "Daniel Jongen is the founder and Executive Technical Producer of Technically Creative, with 15+ years in live production, touring and broadcast.",
   },
   alternates: {
     canonical: "https://www.tc.agency/about-daniel",

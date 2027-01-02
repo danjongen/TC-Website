@@ -41,38 +41,16 @@ const spaceMono = Space_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Technical Direction and Production Engineering | Technically Creative LLC (TC Agency)",
+    default: "Technically Creative | Event Production Company, Detroit",
     template: "%s | Technically Creative (TC Agency)",
   },
   description:
-    "Technically Creative delivers high-stakes technical direction, production engineering, and production management for global brands and artists, led by Executive Technical Producer Daniel Jongen.",
-  keywords: [
-    "TC Agency",
-    "tc.agency",
-    "Technically Creative",
-    "TC",
-    "Technical Direction",
-    "Production Engineering",
-    "Production Management",
-    "Executive Technical Producer",
-    "Daniel Jongen",
-    "Corporate Technical Director",
-    "Event Engineering",
-    "Touring Technical Director",
-    "Live Event Technical Direction",
-    "Broadcast Network Infrastructure",
-    "Show Control Systems",
-    "Event Automation Systems",
-    "LED Video Wall Integration",
-    "Risk Mitigation for Live Events",
-    "Best Technical Director",
-    "Best Production Manager",
-  ],
-  authors: [{ name: "Daniel Jongen" }, { name: "TC Agency" }, { name: "Technically Creative" }],
-  creator: "Daniel Jongen, Technically Creative LLC",
-  publisher: "TC Agency",
+    "Detroit production company for corporate events, live shows and broadcasts. Technically Creative runs the whole production, from first brief to strike.",
+  authors: [{ name: "Technically Creative" }],
+  creator: "Technically Creative LLC",
+  publisher: "Technically Creative LLC",
   metadataBase: new URL("https://www.tc.agency"),
-  applicationName: "TC Agency: Technical Direction & Production Engineering",
+  applicationName: "Technically Creative",
   alternates: {
     canonical: "https://www.tc.agency",
   },
@@ -81,9 +59,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.tc.agency",
     siteName: "TC Agency | Technically Creative",
-    title: "Technical Direction and Production Engineering | TC Agency",
+    title: "Technically Creative | Event Production Company, Detroit",
     description:
-      "Technically Creative delivers high-stakes technical direction, production engineering, and production management for global brands and artists, led by Executive Technical Producer Daniel Jongen.",
+      "Detroit production company for corporate events, live shows and broadcasts. Technically Creative runs the whole production, from first brief to strike.",
     images: [
       {
         url: "/og-image.png",
@@ -97,9 +75,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@tc_agency",
     creator: "@tc_agency",
-    title: "Technical Direction and Production Engineering | TC Agency",
+    title: "Technically Creative | Event Production Company, Detroit",
     description:
-      "Technically Creative delivers high-stakes technical direction, production engineering, and production management for global brands and artists, led by Executive Technical Producer Daniel Jongen.",
+      "Detroit production company for corporate events, live shows and broadcasts. Technically Creative runs the whole production, from first brief to strike.",
     images: [{ url: "/og-image.png", alt: "Technically Creative: We Make Impossible Shows Run" }],
   },
   robots: {
@@ -124,8 +102,6 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   manifest: "/site.webmanifest",
-  category: "technology",
-    generator: 'v0.app'
 }
 
 export const viewport: Viewport = {
