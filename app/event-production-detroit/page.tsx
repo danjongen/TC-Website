@@ -44,19 +44,12 @@ const included = [
   "Show calling, strike and a short report after",
 ]
 
-/* Everything here is already public on the corporate events page or in the station case study. */
-const work = [
-  {
-    title: "Downtown vehicle reveal on a multi-site live broadcast",
-    body: "An auto show reveal that brought 1,000+ vehicles into downtown Detroit, carried live across sites and coordinated with police and federal security.",
-  },
-  {
-    title: "Michigan Central Station, from scan to event plan",
-    body: "A 3D scan of the station became a venue model, renders of a planned event, and accurate CAD plans the production team can build from.",
-    href: "/insights/michigan-central-station-scan-to-event-plan",
-    link: "READ THE CASE STUDY",
-  },
-]
+/* Technically Creative's own work only: no shows from before the company, April 2025. */
+const work = {
+  title: "Michigan Central Station, from scan to event plan",
+  body: "A 3D scan of the station became a venue model, renders of a planned event, and accurate CAD plans the production team can build from.",
+  href: "/insights/michigan-central-station-scan-to-event-plan",
+}
 
 const linkClass =
   "inline-block py-1 font-mono text-xs tracking-[0.2em] text-zinc-400 transition-colors duration-300 ease-expo hover:text-[#00D26A]"
@@ -142,26 +135,20 @@ export default function DetroitPage() {
               RENDER: MICHIGAN CENTRAL STATION
             </figcaption>
           </figure>
-          <div className="grid gap-12 md:grid-cols-2">
-            {work.map((item) => (
-              <article key={item.title}>
-                <h3 data-reveal="rise" className="text-2xl font-semibold tracking-[-0.03em]">
-                  {item.title}
-                </h3>
-                <p data-reveal="fade" className="mt-4 max-w-xl text-base leading-relaxed text-zinc-400">
-                  {item.body}
-                </p>
-                {item.href ? (
-                  <Link data-reveal="fade" href={item.href} className={`mt-4 ${linkClass}`}>
-                    {item.link} →
-                  </Link>
-                ) : null}
-              </article>
-            ))}
+          <h3 data-reveal="rise" className="text-2xl font-semibold tracking-[-0.03em]">
+            {work.title}
+          </h3>
+          <p data-reveal="fade" className="mt-4 max-w-xl text-base leading-relaxed text-zinc-400">
+            {work.body}
+          </p>
+          <div className="mt-6 flex flex-wrap gap-x-10 gap-y-2">
+            <Link data-reveal="fade" href={work.href} className={linkClass}>
+              READ THE CASE STUDY →
+            </Link>
+            <Link data-reveal="fade" href="/services/corporate-events" className={linkClass}>
+              MORE CORPORATE EVENTS →
+            </Link>
           </div>
-          <Link data-reveal="fade" href="/services/corporate-events" className={`mt-12 ${linkClass}`}>
-            MORE CORPORATE EVENTS →
-          </Link>
         </section>
 
         <section aria-labelledby="before-you-call" className="max-w-3xl">
