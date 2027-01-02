@@ -9,8 +9,8 @@
  *
  * Why vanilla and not React: it runs before hydration, so reveals work while
  * the JS bundle is still downloading, and it never touches DOM attributes,
- * so there are no hydration mismatches. With JS off, reduced motion, or an
- * old browser it does nothing and every element renders in its final state.
+ * so there are no hydration mismatches. With JS off, reduced motion, a browser
+ * driven by software, or an old browser it does nothing and every element renders in its final state.
  *
  * Variants:
  *   rise     mask-rise for headings (the hero's line reveal, for any block)
@@ -32,6 +32,9 @@ export const REVEAL_SCRIPT = `(function () {
   try {
     if (!window.IntersectionObserver || !window.MutationObserver || !Element.prototype.animate) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // A browser driven by software (an assistant, a test) says so here. It reads
+    // the page from pictures without scrolling, and would see blank space.
+    if (navigator.webdriver) return;
     var EXPO = "cubic-bezier(0.16, 1, 0.3, 1)";
     // The dot mask is spelled out as stepped keyframes rather than a var():
     // engines resolve var() in animated keyframes once, not per frame. Mask
