@@ -6,28 +6,24 @@ import { Footer } from "@/components/footer"
 import { BreadcrumbSchema } from "@/components/structured-data"
 import { CueLabel } from "@/components/motion/cue-label"
 
+const TITLE = "About Technically Creative | Detroit Event Production"
+const DESCRIPTION =
+  "Technically Creative is a Detroit production company for corporate events, live shows and installations. See how we scope, plan and call a show."
+
 export const metadata: Metadata = {
-  title: "About TC Agency | Production Engineering for High-Stakes Events",
-  description:
-    "Learn about TC Agency (Technically Creative) and Executive Technical Producer Daniel Jongen. We bring engineering-grade systems and technical direction to global events, tours, and productions.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   openGraph: {
-    title: "About TC Agency | Production Engineering for High-Stakes Events",
-    description:
-      "Learn about TC Agency and Executive Technical Producer Daniel Jongen. Engineering-grade systems for global events, tours, and productions.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "https://www.tc.agency/about",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "About TC Agency | Production Engineering",
-      },
-    ],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: TITLE }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About TC Agency | Production Engineering",
-    description: "Learn about TC Agency and Executive Technical Producer Daniel Jongen.",
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ["/og-image.png"],
   },
   alternates: {
     canonical: "https://www.tc.agency/about",
@@ -101,8 +97,8 @@ export default function AboutPage() {
                 Engineering calm into chaos.
               </h1>
               <p data-reveal="fade" className="text-lg leading-relaxed text-zinc-400 max-w-xl">
-                We bring systematic precision to high-stakes live production. Where others see complexity, we see
-                solvable systems.
+                Detroit production company for corporate events, live shows and installations. Where others see
+                complexity, we see solvable systems.
               </p>
             </div>
           </div>

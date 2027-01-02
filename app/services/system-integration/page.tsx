@@ -15,23 +15,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "System Integration | Production Network Engineering | TC Agency",
+  title: { absolute: "Event Network and Show Control | Technically Creative" },
   description:
-    "TC Agency designs and builds fully integrated production networks for live events. Protocol translation, redundancy planning, real-time monitoring, and multi-vendor system unification across OSC, MIDI, DMX, sACN, Art-Net, NDI, and Dante.",
-  keywords: [
-    "system integration live events",
-    "production network engineering",
-    "OSC MIDI DMX integration",
-    "live event network design",
-    "protocol translation",
-    "sACN Art-Net NDI Dante",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Show networks for live events: lighting, video, audio and control on one planned system, with backup paths and monitoring. Dante, NDI, sACN and Art-Net.",
   openGraph: {
-    title: "System Integration | Production Network Engineering | TC Agency",
+    title: "Event Network and Show Control | Technically Creative",
     description:
-      "One system, one interface, zero gaps. TC Agency engineers fully integrated production networks that unify every protocol, vendor, and subsystem in your live environment.",
+      "Show networks for live events: lighting, video, audio and control on one planned system, with backup paths and monitoring. Dante, NDI, sACN and Art-Net.",
     url: "https://www.tc.agency/services/system-integration",
     type: "website",
     images: [
@@ -45,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "System Integration | Production Network Engineering | TC Agency",
+    title: "Event Network and Show Control | Technically Creative",
     description:
-      "One system, one interface, zero gaps. TC Agency engineers fully integrated production networks for high-stakes live events.",
+      "Show networks for live events: lighting, video, audio and control on one planned system, with backup paths and monitoring. Dante, NDI, sACN and Art-Net.",
     images: ["/og-image.png"],
   },
   alternates: {
@@ -179,7 +169,7 @@ export default function SystemIntegrationPage() {
           <div className="mb-16 max-w-4xl">
             <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / SYSTEM INTEGRATION</CueLabel>
             <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
-              Production Network Engineering
+              Event networks and show control
             </h1>
             <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
               Making all your production technology talk to each other. One system, one interface, zero gaps. We engineer

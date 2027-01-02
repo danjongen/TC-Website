@@ -5,25 +5,14 @@ import { ArrowLeft, ArrowRight } from "lucide-react"
 import { CueLabel } from "@/components/motion/cue-label"
 import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-data"
 
-const TITLE = "Corporate Events and Public Announcements | Keynotes, Launches and Broadcast | TC Agency"
+const TITLE = "Corporate Event Production | Technically Creative"
 const DESCRIPTION =
-  "Senior-led production for corporate and public-sector keynotes, launches, multi-site broadcast announcements and executive events. One accountable lead from brief to strike."
+  "Keynotes, launches, multi-site announcements and executive events. Technically Creative takes the whole production, from first brief to strike."
 const URL = "https://www.tc.agency/services/corporate-events"
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  keywords: [
-    "corporate event production",
-    "keynote production",
-    "product launch production",
-    "multi-site broadcast",
-    "remote production",
-    "public sector events",
-    "executive town hall production",
-    "TC Agency",
-    "Technically Creative",
-  ],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
@@ -225,6 +214,12 @@ const reasons = [
 ]
 
 const related = [
+  {
+    label: "Detroit",
+    title: "Event Production in Detroit",
+    body: "What we take on in the city, how quoting works and how much notice helps.",
+    href: "/event-production-detroit",
+  },
   {
     label: "Service",
     title: "Technical Direction",
@@ -535,7 +530,7 @@ export default function CorporateEventsPage() {
           <h2 data-reveal="rise" className="mb-8 text-2xl font-semibold tracking-[-0.03em]">
             Related
           </h2>
-          <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-3">
+          <div className="grid gap-px border border-zinc-800 bg-zinc-900 md:grid-cols-2">
             {related.map((item) => (
               <Link
                 key={item.href}

@@ -84,9 +84,10 @@ export function ContactForm() {
     >
       <input ref={elapsedRef} type="hidden" name="form_elapsed_ms" defaultValue="" />
       <input type="hidden" name="source" value={source} />
-      {/* honeypot: hidden from humans; the server action drops submissions that fill it */}
+      {/* honeypot: hidden from people; the server action drops submissions that fill it. The label says so, because
+          assistants that fill in the form for someone can see it. */}
       <div className="absolute -left-[9999px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
-        <label htmlFor="company_website">Company website</label>
+        <label htmlFor="company_website">Leave this box empty</label>
         <input type="text" id="company_website" name="company_website" tabIndex={-1} autoComplete="off" />
       </div>
       {state?.error && (

@@ -1,4 +1,5 @@
 import { FEATURED_PROJECTS } from "@/lib/work"
+import { BUYER_FACTS } from "@/lib/buyer-facts"
 
 const SITE = "https://www.tc.agency"
 
@@ -8,6 +9,7 @@ const SITE = "https://www.tc.agency"
  */
 
 const SERVICES: [string, string, string][] = [
+  ["Event Production in Detroit", "/event-production-detroit", "Corporate events, launches and live broadcasts produced in Detroit."],
   ["Corporate Events", "/services/corporate-events", "End-to-end delivery for keynotes, launches, announcements and executive events."],
   ["Technical Direction", "/services/technical-direction", "End-to-end technical leadership. One point of control for all production systems."],
   ["Production Management", "/services/production-management", "Complete production oversight: timeline, budget and logistics."],
@@ -54,7 +56,10 @@ export function buildLlmsTxt() {
     "",
     "> Detroit production company for corporate events, live shows and broadcasts. Technically Creative runs the whole production, from first brief to strike, with one senior lead: event production, technical direction and production engineering, wherever the show is.",
     "",
-    "- Based in: Detroit, Michigan, United States",
+    `- Where: ${BUYER_FACTS.where}`,
+    `- Cost: ${BUYER_FACTS.cost}`,
+    `- Notice: ${BUYER_FACTS.notice}`,
+    `- Reply: ${BUYER_FACTS.reply}`,
     "- Contact: info@tc.agency, +1 313 708 9185",
     `- Start a project: ${SITE}/contact`,
     "",

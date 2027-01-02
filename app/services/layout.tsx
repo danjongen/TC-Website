@@ -3,26 +3,16 @@ import type { Metadata } from "next"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 
+const TITLE = "Event Production Services | Technically Creative"
+const DESCRIPTION =
+  "Corporate events, technical direction, production management, show networks, 3D venue scanning and Unreal Engine, from a Detroit production company."
+
 export const metadata: Metadata = {
-  title: "Services",
-  description:
-    "Full-spectrum production engineering services: corporate events, technical direction, automation, system integration, 3D scanning, Unreal Engine, and custom fabrication.",
-  keywords: [
-    "production engineering services",
-    "corporate event production",
-    "technical direction",
-    "event automation",
-    "system integration",
-    "3D scanning services",
-    "Unreal Engine production",
-    "LED video wall integration",
-    "custom fabrication",
-    "show control systems",
-  ],
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   openGraph: {
-    title: "Services",
-    description:
-      "Full-spectrum production engineering, including corporate and public events. Every technical discipline under one roof, working as a unified system.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "https://www.tc.agency/services",
     siteName: "TC Agency",
     images: [
@@ -37,8 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services | TC Agency",
-    description: "Full-spectrum production engineering for high-stakes live events.",
+    title: TITLE,
+    description: DESCRIPTION,
     images: ["/images/dsf3815.jpg"],
   },
   alternates: {

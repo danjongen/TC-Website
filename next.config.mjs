@@ -86,6 +86,17 @@ const nextConfig = {
         destination: '/services',
         permanent: true,
       },
+      // Each of these two services had a second, shorter page. One page each now.
+      {
+        source: '/services/consulting',
+        destination: '/services/executive-consulting',
+        permanent: true,
+      },
+      {
+        source: '/services/automation',
+        destination: '/services/workflow-automation',
+        permanent: true,
+      },
     ]
   },
 }

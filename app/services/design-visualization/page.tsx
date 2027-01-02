@@ -20,25 +20,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Design & Visualization | Technical Drafting & 3D Rendering | TC Agency",
+  title: { absolute: "Event CAD Drawings and 3D Renders | Technically Creative" },
   description:
-    "TC Agency delivers production design visualization, 3D CAD modeling, photorealistic rendering, and technical drafting for live events. From concept to production-ready blueprint with 99.5% dimensional accuracy.",
-  keywords: [
-    "production design visualization",
-    "3D CAD live events",
-    "event design rendering",
-    "technical drafting production",
-    "3D modeling live events",
-    "photorealistic rendering",
-    "technical drawings",
-    "venue visualization",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "CAD drawings, 3D models and renders for live events, so everyone can see and check the show before anything is built.",
   openGraph: {
-    title: "Design & Visualization | Technical Drafting & 3D Rendering | TC Agency",
+    title: "Event CAD Drawings and 3D Renders | Technically Creative",
     description:
-      "From concept to production-ready blueprint. 3D CAD modeling, photorealistic rendering, and technical drafting that eliminates guesswork and reduces change orders.",
+      "CAD drawings, 3D models and renders for live events, so everyone can see and check the show before anything is built.",
     url: "https://www.tc.agency/services/design-visualization",
     type: "website",
     images: [
@@ -52,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Design & Visualization | Technical Drafting & 3D Rendering | TC Agency",
+    title: "Event CAD Drawings and 3D Renders | Technically Creative",
     description:
-      "From concept to production-ready blueprint. 3D CAD modeling, photorealistic rendering, and technical drafting that eliminates guesswork and reduces change orders.",
+      "CAD drawings, 3D models and renders for live events, so everyone can see and check the show before anything is built.",
     images: ["/og-image.png"],
   },
   alternates: {

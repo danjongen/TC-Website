@@ -1,94 +1,6 @@
 // JSON-LD Structured Data components for SEO
 // Provides rich snippets for search engines
 
-export function OrganizationSchema() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://www.tc.agency/#organization",
-    name: "TC Agency",
-    legalName: "Technically Creative LLC",
-    alternateName: ["Technically Creative", "TC", "tc.agency", "TC Production Engineering"],
-    url: "https://www.tc.agency",
-    logo: {
-      "@type": "ImageObject",
-      url: "https://www.tc.agency/og-image.png",
-      width: 1200,
-      height: 630,
-    },
-    image: "https://www.tc.agency/og-image.png",
-    description:
-      "TC Agency (tc.agency) is Technically Creative: production engineering, technical direction, and live event automation for high-stakes shows worldwide.",
-    email: "info@tc.agency",
-    telephone: "+1-313-708-9185",
-    foundingDate: "2020",
-    numberOfEmployees: {
-      "@type": "QuantitativeValue",
-      minValue: 10,
-      maxValue: 50,
-    },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Detroit",
-      addressRegion: "MI",
-      addressCountry: "US",
-    },
-    slogan: "Systems & Rigor for High-Stakes Events",
-    knowsAbout: [
-      "Production Engineering",
-      "Technical Direction",
-      "Live Event Production",
-      "System Integration",
-      "Workflow Automation",
-      "3D Scanning",
-      "Unreal Engine",
-      "LED Video Walls",
-      "Concert Production",
-      "Broadcast Engineering",
-    ],
-    sameAs: ["https://www.linkedin.com/company/technicallycreative"],
-  }
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-}
-
-export function LocalBusinessSchema() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://www.tc.agency/#localbusiness",
-    name: "TC Agency | Technically Creative",
-    image: "https://www.tc.agency/og-image.png",
-    url: "https://www.tc.agency",
-    email: "info@tc.agency",
-    telephone: "+1-313-708-9185",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Detroit",
-      addressRegion: "MI",
-      addressCountry: "US",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 42.3314,
-      longitude: -83.0458,
-    },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "09:00",
-      closes: "18:00",
-    },
-    priceRange: "$$$",
-    serviceArea: {
-      "@type": "Place",
-      name: "Worldwide",
-    },
-  }
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-}
-
 export function ServiceSchema({ services }: { services: { name: string; description: string; url?: string }[] }) {
   const schema = {
     "@context": "https://schema.org",
@@ -112,23 +24,6 @@ export function ServiceSchema({ services }: { services: { name: string; descript
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 }
 
-export function WebsiteSchema() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "https://www.tc.agency/#website",
-    url: "https://www.tc.agency",
-    name: "TC Agency | Technically Creative",
-    description: "Production engineering, technical direction, and live event automation for high-stakes events.",
-    publisher: {
-      "@id": "https://www.tc.agency/#organization",
-    },
-    inLanguage: "en-US",
-  }
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-}
-
 export function BreadcrumbSchema({ items }: { items: { name: string; url: string }[] }) {
   const schema = {
     "@context": "https://schema.org",
@@ -138,23 +33,6 @@ export function BreadcrumbSchema({ items }: { items: { name: string; url: string
       position: index + 1,
       name: item.name,
       item: item.url,
-    })),
-  }
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-}
-
-export function FAQSchema({ faqs }: { faqs: { question: string; answer: string }[] }) {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.answer,
-      },
     })),
   }
 

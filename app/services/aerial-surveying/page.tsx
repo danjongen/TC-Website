@@ -20,24 +20,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Aerial Surveying | Drone Mapping & Photogrammetry | TC Agency",
+  title: { absolute: "Drone Mapping for Venues and Sites | Technically Creative" },
   description:
-    "TC Agency provides FAA Part 107 certified aerial surveying for live event venues and production sites. Drone-based photogrammetry, thermal imaging, orthomosaic mapping, and volumetric analysis with 1cm/px ground resolution.",
-  keywords: [
-    "aerial surveying live events",
-    "drone mapping production",
-    "site survey photogrammetry",
-    "venue aerial documentation",
-    "orthomosaic mapping",
-    "thermal imaging drone",
-    "volumetric analysis",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Aerial photos, maps and measurements of venues and event sites, ready for site plans and production drawings.",
   openGraph: {
-    title: "Aerial Surveying | Drone Mapping & Photogrammetry | TC Agency",
+    title: "Drone Mapping for Venues and Sites | Technically Creative",
     description:
-      "FAA Part 107 certified drone operations for venue documentation, site analysis, and production planning. Photogrammetry, thermal imaging, and orthomosaic mapping.",
+      "Aerial photos, maps and measurements of venues and event sites, ready for site plans and production drawings.",
     url: "https://www.tc.agency/services/aerial-surveying",
     type: "website",
     images: [
@@ -51,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aerial Surveying | Drone Mapping & Photogrammetry | TC Agency",
+    title: "Drone Mapping for Venues and Sites | Technically Creative",
     description:
-      "FAA Part 107 certified drone operations for venue documentation, site analysis, and production planning.",
+      "Aerial photos, maps and measurements of venues and event sites, ready for site plans and production drawings.",
     images: ["/og-image.png"],
   },
   alternates: {

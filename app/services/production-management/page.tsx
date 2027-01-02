@@ -15,24 +15,13 @@ import { BreadcrumbSchema, ServicePageSchema } from "@/components/structured-dat
 import { ServiceAccordion } from "@/components/v2/service-accordion"
 
 export const metadata: Metadata = {
-  title: "Production Management | Live Event Production | TC Agency",
+  title: { absolute: "Event Production Management | Technically Creative" },
   description:
-    "End-to-end production management for live events, tours, and installations. TC Agency delivers timeline control, budget tracking, logistics coordination, and stakeholder communication with precision and accountability.",
-  keywords: [
-    "production manager for hire",
-    "live event production management",
-    "touring production manager",
-    "event logistics management",
-    "production coordination",
-    "budget tracking",
-    "timeline management",
-    "TC Agency",
-    "Technically Creative",
-  ],
+    "Schedule, budget, vendors, crew and logistics for live events and tours, managed from first brief through show day and strike.",
   openGraph: {
-    title: "Production Management | Live Event Production | TC Agency",
+    title: "Event Production Management | Technically Creative",
     description:
-      "End-to-end production management for live events, tours, and installations. Timeline control, budget tracking, logistics coordination, and stakeholder communication.",
+      "Schedule, budget, vendors, crew and logistics for live events and tours, managed from first brief through show day and strike.",
     url: "https://www.tc.agency/services/production-management",
     type: "website",
     images: [
@@ -46,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Production Management | Live Event Production | TC Agency",
+    title: "Event Production Management | Technically Creative",
     description:
-      "End-to-end production management for live events, tours, and installations. Timeline control, budget tracking, logistics coordination, and stakeholder communication.",
+      "Schedule, budget, vendors, crew and logistics for live events and tours, managed from first brief through show day and strike.",
     images: ["/og-image.png"],
   },
   alternates: {
@@ -184,7 +173,7 @@ export default function ProductionManagementPage() {
           <div className="mb-16 max-w-4xl">
             <CueLabel className="mb-6 font-mono text-[11px] tracking-[0.2em] text-zinc-400">SERVICE / PRODUCTION MANAGEMENT</CueLabel>
             <h1 data-vt="title" data-reveal="rise" className="w-fit text-4xl md:text-5xl lg:text-6xl font-semibold tracking-[-0.03em] mb-6">
-              Production Management
+              Event production management
             </h1>
             <p data-reveal="fade" className="text-xl text-muted-foreground leading-relaxed">
               Complete production oversight from first concept to final wrap. We manage timelines, budgets, logistics,
