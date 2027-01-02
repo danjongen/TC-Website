@@ -44,7 +44,7 @@ const included = [
   "Show calling, strike and a short report after",
 ]
 
-/* Technically Creative's own work only: no shows from before the company, April 2025. */
+/* Technically Creative projects only. */
 const work = {
   title: "Michigan Central Station, from scan to event plan",
   body: "A 3D scan of the station became a venue model, renders of a planned event, and accurate CAD plans the production team can build from.",
